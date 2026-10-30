@@ -1,0 +1,1655 @@
+{
+  "schema_version": 1,
+  "zenodo_record": null,
+  "description": "Zenodo supplies datasets, checkpoints, analysis inputs, and generated outputs separately from Git. Paths are relative to the repository root.",
+  "plots": [
+    {
+      "id": "fb15k237_target_comparison",
+      "series": [
+        [
+          "Base CQA model",
+          "results/fb15k237-betae_10_0.0002_default_test_mixed_target_1757178216_rq8chcd6"
+        ],
+        [
+          "MeanCosine",
+          "results/fb15k237-betae_10_0.0002_cosine_mean_test_mixed_target_1757240412_4fkuo5mv"
+        ],
+        [
+          "NQR",
+          "results/fb15k237-betae_10_0.0002_nqr_0.001_test_mixed_target_1757332560_2s3z0uom"
+        ],
+        [
+          "SCORE",
+          "results/fb15k237-betae_10_0.0002_score_test_mixed_target_1757349746_vcvn45r2"
+        ]
+      ],
+      "output_filename": "fb15k237_target_comparison.pdf",
+      "fig_title": "FB15K-237"
+    },
+    {
+      "id": "fb15k237_gnn_qe_target_comparison",
+      "series": [
+        [
+          "Base CQA model",
+          "results/fb15k237-betae_gnnqe_default_test_mixed_target_1775320179"
+        ],
+        [
+          "MeanCosine",
+          "results/fb15k237-betae_gnnqe_cosine_0.75_0.5_complex_test_mixed_target_1775364114"
+        ],
+        [
+          "SCORE",
+          "results/fb15k237-betae_gnnqe_score_1.0_0.5_complex_test_mixed_target_1775363573"
+        ]
+      ],
+      "output_filename": "fb15k237_gnn_qe_target_comparison.pdf",
+      "fig_title": "FB15K-237 - Base CQA model: GNN-QE",
+      "add_legend": true
+    },
+    {
+      "id": "fb15k237_ultraquery_target_comparison",
+      "series": [
+        [
+          "Base CQA model",
+          "results/fb15k237-betae_ultraquery_default_test_mixed_target_1775503434"
+        ],
+        [
+          "MeanCosine",
+          "results/fb15k237-betae_ultraquery_cosine_0.75_0.5_complex_test_mixed_target_1775503441"
+        ],
+        [
+          "SCORE",
+          "results/fb15k237-betae_ultraquery_score_1.0_0.5_complex_test_mixed_target_1775503452"
+        ]
+      ],
+      "output_filename": "fb15k237_ultraquery_target_comparison.pdf",
+      "fig_title": "FB15K-237 - Base CQA model: UltraQuery",
+      "add_legend": true
+    },
+    {
+      "id": "hetionet_target_comparison",
+      "series": [
+        [
+          "Base CQA model",
+          "results/hetionet_10_0.001_default_test_mixed_target_1757178246_dxkau1zu"
+        ],
+        [
+          "MeanCosine",
+          "results/hetionet_10_0.001_cosine_mean_test_mixed_target_1757240403_6n5n8deo"
+        ],
+        [
+          "NQR",
+          "results/hetionet_10_0.001_nqr_0.001_test_mixed_target_1757350038_cd4q5jcy"
+        ],
+        [
+          "SCORE",
+          "results/hetionet_10_0.001_score_test_mixed_target_1757349853_6opdbv9s"
+        ]
+      ],
+      "output_filename": "hetionet_target_comparison.pdf",
+      "fig_title": "Hetionet"
+    },
+    {
+      "id": "nell995_target_comparison",
+      "series": [
+        [
+          "Base CQA model",
+          "results/nell-betae_10_0.0002_default_test_mixed_target_1757178211_0pf4oo3l"
+        ],
+        [
+          "MeanCosine",
+          "results/nell-betae_10_0.0002_cosine_mean_test_mixed_target_1757240402_p0iy5bvo"
+        ],
+        [
+          "NQR",
+          "results/nell-betae_10_0.0002_nqr_0.001_test_mixed_target_1757350066_70pd7fnx"
+        ],
+        [
+          "SCORE",
+          "results/nell-betae_10_0.0002_score_test_mixed_target_1757349914_mim7r1ox"
+        ]
+      ],
+      "output_filename": "nell995_target_comparison.pdf",
+      "add_legend": true,
+      "fig_title": "NELL-995"
+    },
+    {
+      "id": "nell995_gnn_qe_target_comparison",
+      "series": [
+        [
+          "Base CQA model",
+          "results/nell-betae_gnnqe_default_test_mixed_target_1775400701"
+        ],
+        [
+          "MeanCosine",
+          "results/nell-betae_gnnqe_cosine_0.75_0.5_complex_test_mixed_target_1775400728"
+        ],
+        [
+          "SCORE",
+          "results/nell-betae_gnnqe_score_1.0_0.25_complex_test_mixed_target_1775400759"
+        ]
+      ],
+      "output_filename": "nell995_gnn_qe_target_comparison.pdf",
+      "fig_title": "NELL995 - Base CQA model: GNN-QE",
+      "add_legend": true
+    },
+    {
+      "id": "nell995_ultraquery_target_comparison",
+      "series": [
+        [
+          "Base CQA model",
+          "results/nell-betae_ultraquery_default_test_mixed_target_1775503445"
+        ],
+        [
+          "MeanCosine",
+          "results/nell-betae_ultraquery_cosine_0.75_0.5_complex_test_mixed_target_1775503445"
+        ],
+        [
+          "SCORE",
+          "results/nell-betae_ultraquery_score_1.0_0.25_complex_test_mixed_target_1775503440"
+        ]
+      ],
+      "output_filename": "nell995_ultraquery_target_comparison.pdf",
+      "fig_title": "NELL995 - Base CQA model: UltraQuery",
+      "add_legend": true
+    },
+    {
+      "id": "fb15k237_full_comparison",
+      "series": [
+        [
+          "Base CQA model",
+          "results/fb15k237-betae_10_0.0002_default_test_mixed_full_1757178217_q1f9v156"
+        ],
+        [
+          "SCORE",
+          "results/fb15k237-betae_10_0.0002_score_test_mixed_full_1757349830_k9k9hl3w"
+        ],
+        [
+          "MeanCosine",
+          "results/fb15k237-betae_10_0.0002_cosine_mean_test_mixed_full_1784977268_rscj5399"
+        ]
+      ],
+      "output_filename": "fb15k237_full_comparison.pdf",
+      "fig_title": "FB15K-237",
+      "add_legend": true
+    },
+    {
+      "id": "fb15k237_gnn_qe_full_comparison",
+      "series": [
+        [
+          "Base CQA model",
+          "results/fb15k237-betae_gnnqe_default_test_mixed_full_1775400362"
+        ],
+        [
+          "SCORE",
+          "results/fb15k237-betae_gnnqe_score_1.0_0.5_complex_test_mixed_full_1775400213"
+        ]
+      ],
+      "output_filename": "fb15k237_gnn_qe_full_comparison.pdf",
+      "fig_title": "FB15K-237 - Base CQA model: GNN-QE",
+      "add_legend": true
+    },
+    {
+      "id": "fb15k237_ultraquery_full_comparison",
+      "series": [
+        [
+          "Base CQA model",
+          "results/fb15k237-betae_ultraquery_default_test_mixed_full_1775503450"
+        ],
+        [
+          "SCORE",
+          "results/fb15k237-betae_ultraquery_score_1.0_0.5_complex_test_mixed_full_1775503442"
+        ]
+      ],
+      "output_filename": "fb15k237_ultraquery_full_comparison.pdf",
+      "fig_title": "FB15K-237 - Base CQA model: UltraQuery",
+      "add_legend": true
+    },
+    {
+      "id": "hetionet_full_comparison",
+      "series": [
+        [
+          "Base CQA model",
+          "results/hetionet_10_0.001_default_test_mixed_full_1757178247_2vbjrw1k"
+        ],
+        [
+          "SCORE",
+          "results/hetionet_10_0.001_score_test_mixed_full_1757349853_s6l28qfp"
+        ],
+        [
+          "MeanCosine",
+          "results/hetionet_10_0.001_cosine_mean_test_mixed_full_1784977623_dnungge5"
+        ]
+      ],
+      "output_filename": "hetionet_full_comparison.pdf",
+      "fig_title": "Hetionet",
+      "add_legend": true
+    },
+    {
+      "id": "nell995_full_comparison",
+      "series": [
+        [
+          "Base CQA model",
+          "results/nell-betae_10_0.0002_default_test_mixed_full_1757178218_9jqnj61o"
+        ],
+        [
+          "SCORE",
+          "results/nell-betae_10_0.0002_score_test_mixed_full_1757349943_q3v0uj0e"
+        ],
+        [
+          "MeanCosine",
+          "results/nell-betae_10_0.0002_cosine_mean_test_mixed_full_1784977711_bi0eed8g"
+        ]
+      ],
+      "output_filename": "nell995_full_comparison.pdf",
+      "add_legend": true,
+      "fig_title": "NELL-995"
+    },
+    {
+      "id": "nell995_gnn_qe_full_comparison",
+      "series": [
+        [
+          "Base CQA model",
+          "results/nell-betae_gnnqe_default_test_mixed_full_1775400662"
+        ],
+        [
+          "SCORE",
+          "results/nell-betae_gnnqe_score_1.0_0.25_complex_test_mixed_full_1775400819"
+        ]
+      ],
+      "output_filename": "nell995_gnn_qe_full_comparison.pdf",
+      "fig_title": "NELL995 - Base CQA model: GNN-QE",
+      "add_legend": true
+    },
+    {
+      "id": "nell995_ultraquery_full_comparison",
+      "series": [
+        [
+          "Base CQA model",
+          "results/nell-betae_ultraquery_default_test_mixed_full_1775503441"
+        ],
+        [
+          "SCORE",
+          "results/nell-betae_ultraquery_score_1.0_0.25_complex_test_mixed_full_1775503452"
+        ]
+      ],
+      "output_filename": "nell995_ultraquery_full_comparison.pdf",
+      "fig_title": "NELL995 - Base CQA model: UltraQuery",
+      "add_legend": true
+    },
+    {
+      "id": "fb15k237_noise_robustness",
+      "series": [
+        [
+          "Base CQA model",
+          "results/fb15k237-betae_10_0.0002_default_test_mixed_full_1757178217_q1f9v156"
+        ],
+        [
+          "0",
+          "results/fb15k237-betae_10_0.0002_score_test_mixed_full_1757349830_k9k9hl3w"
+        ],
+        [
+          "0.1",
+          "results/robustness/fb15k237-betae_10_0.0002_score_noise0.1_test_mixed_full_1784983760_0busdx4m"
+        ],
+        [
+          "0.2",
+          "results/robustness/fb15k237-betae_10_0.0002_score_noise0.2_test_mixed_full_1784983760_uezuylab"
+        ],
+        [
+          "0.4",
+          "results/robustness/fb15k237-betae_10_0.0002_score_noise0.4_test_mixed_full_1784983760_scrtf729"
+        ],
+        [
+          "0.6",
+          "results/robustness/fb15k237-betae_10_0.0002_score_noise0.6_test_mixed_full_1784983795_053be6j2"
+        ],
+        [
+          "0.8",
+          "results/robustness/fb15k237-betae_10_0.0002_score_noise0.8_test_mixed_full_1784983788_qz4r902s"
+        ]
+      ],
+      "output_filename": "fb15k237_noise_robustness.pdf",
+      "fig_title": "FB15K-237",
+      "add_legend": true,
+      "heatmap": true
+    }
+  ],
+  "analyses": {
+    "fb15k237_target_comparison": {
+      "script": "analysis/plots.py",
+      "args": [
+        "--plots",
+        "fb15k237_target_comparison",
+        "--output-dir",
+        "{output_dir}/plots-rebuttal"
+      ],
+      "inputs": [
+        "results/fb15k237-betae_10_0.0002_cosine_mean_test_mixed_target_1757240412_4fkuo5mv/metrics_over_time_test_mixed.pkl",
+        "results/fb15k237-betae_10_0.0002_default_test_mixed_target_1757178216_rq8chcd6/metrics_over_time_test_mixed.pkl",
+        "results/fb15k237-betae_10_0.0002_nqr_0.001_test_mixed_target_1757332560_2s3z0uom/metrics_over_time_test_mixed.pkl",
+        "results/fb15k237-betae_10_0.0002_score_test_mixed_target_1757349746_vcvn45r2/metrics_over_time_test_mixed.pkl"
+      ],
+      "outputs": [
+        "plots-rebuttal/fb15k237_target_comparison.pdf"
+      ]
+    },
+    "fb15k237_gnn_qe_target_comparison": {
+      "script": "analysis/plots.py",
+      "args": [
+        "--plots",
+        "fb15k237_gnn_qe_target_comparison",
+        "--output-dir",
+        "{output_dir}/plots-rebuttal"
+      ],
+      "inputs": [
+        "results/fb15k237-betae_gnnqe_cosine_0.75_0.5_complex_test_mixed_target_1775364114/metrics_over_time_test_mixed.pkl",
+        "results/fb15k237-betae_gnnqe_default_test_mixed_target_1775320179/metrics_over_time_test_mixed.pkl",
+        "results/fb15k237-betae_gnnqe_score_1.0_0.5_complex_test_mixed_target_1775363573/metrics_over_time_test_mixed.pkl"
+      ],
+      "outputs": [
+        "plots-rebuttal/fb15k237_gnn_qe_target_comparison.pdf"
+      ]
+    },
+    "fb15k237_ultraquery_target_comparison": {
+      "script": "analysis/plots.py",
+      "args": [
+        "--plots",
+        "fb15k237_ultraquery_target_comparison",
+        "--output-dir",
+        "{output_dir}/plots-rebuttal"
+      ],
+      "inputs": [
+        "results/fb15k237-betae_ultraquery_cosine_0.75_0.5_complex_test_mixed_target_1775503441/metrics_over_time_test_mixed.pkl",
+        "results/fb15k237-betae_ultraquery_default_test_mixed_target_1775503434/metrics_over_time_test_mixed.pkl",
+        "results/fb15k237-betae_ultraquery_score_1.0_0.5_complex_test_mixed_target_1775503452/metrics_over_time_test_mixed.pkl"
+      ],
+      "outputs": [
+        "plots-rebuttal/fb15k237_ultraquery_target_comparison.pdf"
+      ]
+    },
+    "hetionet_target_comparison": {
+      "script": "analysis/plots.py",
+      "args": [
+        "--plots",
+        "hetionet_target_comparison",
+        "--output-dir",
+        "{output_dir}/plots-rebuttal"
+      ],
+      "inputs": [
+        "results/hetionet_10_0.001_cosine_mean_test_mixed_target_1757240403_6n5n8deo/metrics_over_time_test_mixed.pkl",
+        "results/hetionet_10_0.001_default_test_mixed_target_1757178246_dxkau1zu/metrics_over_time_test_mixed.pkl",
+        "results/hetionet_10_0.001_nqr_0.001_test_mixed_target_1757350038_cd4q5jcy/metrics_over_time_test_mixed.pkl",
+        "results/hetionet_10_0.001_score_test_mixed_target_1757349853_6opdbv9s/metrics_over_time_test_mixed.pkl"
+      ],
+      "outputs": [
+        "plots-rebuttal/hetionet_target_comparison.pdf"
+      ]
+    },
+    "nell995_target_comparison": {
+      "script": "analysis/plots.py",
+      "args": [
+        "--plots",
+        "nell995_target_comparison",
+        "--output-dir",
+        "{output_dir}/plots-rebuttal"
+      ],
+      "inputs": [
+        "results/nell-betae_10_0.0002_cosine_mean_test_mixed_target_1757240402_p0iy5bvo/metrics_over_time_test_mixed.pkl",
+        "results/nell-betae_10_0.0002_default_test_mixed_target_1757178211_0pf4oo3l/metrics_over_time_test_mixed.pkl",
+        "results/nell-betae_10_0.0002_nqr_0.001_test_mixed_target_1757350066_70pd7fnx/metrics_over_time_test_mixed.pkl",
+        "results/nell-betae_10_0.0002_score_test_mixed_target_1757349914_mim7r1ox/metrics_over_time_test_mixed.pkl"
+      ],
+      "outputs": [
+        "plots-rebuttal/nell995_target_comparison.pdf"
+      ]
+    },
+    "nell995_gnn_qe_target_comparison": {
+      "script": "analysis/plots.py",
+      "args": [
+        "--plots",
+        "nell995_gnn_qe_target_comparison",
+        "--output-dir",
+        "{output_dir}/plots-rebuttal"
+      ],
+      "inputs": [
+        "results/nell-betae_gnnqe_cosine_0.75_0.5_complex_test_mixed_target_1775400728/metrics_over_time_test_mixed.pkl",
+        "results/nell-betae_gnnqe_default_test_mixed_target_1775400701/metrics_over_time_test_mixed.pkl",
+        "results/nell-betae_gnnqe_score_1.0_0.25_complex_test_mixed_target_1775400759/metrics_over_time_test_mixed.pkl"
+      ],
+      "outputs": [
+        "plots-rebuttal/nell995_gnn_qe_target_comparison.pdf"
+      ]
+    },
+    "nell995_ultraquery_target_comparison": {
+      "script": "analysis/plots.py",
+      "args": [
+        "--plots",
+        "nell995_ultraquery_target_comparison",
+        "--output-dir",
+        "{output_dir}/plots-rebuttal"
+      ],
+      "inputs": [
+        "results/nell-betae_ultraquery_cosine_0.75_0.5_complex_test_mixed_target_1775503445/metrics_over_time_test_mixed.pkl",
+        "results/nell-betae_ultraquery_default_test_mixed_target_1775503445/metrics_over_time_test_mixed.pkl",
+        "results/nell-betae_ultraquery_score_1.0_0.25_complex_test_mixed_target_1775503440/metrics_over_time_test_mixed.pkl"
+      ],
+      "outputs": [
+        "plots-rebuttal/nell995_ultraquery_target_comparison.pdf"
+      ]
+    },
+    "fb15k237_full_comparison": {
+      "script": "analysis/plots.py",
+      "args": [
+        "--plots",
+        "fb15k237_full_comparison",
+        "--output-dir",
+        "{output_dir}/plots-rebuttal"
+      ],
+      "inputs": [
+        "results/fb15k237-betae_10_0.0002_cosine_mean_test_mixed_full_1784977268_rscj5399/metrics_over_time_test_mixed.pkl",
+        "results/fb15k237-betae_10_0.0002_default_test_mixed_full_1757178217_q1f9v156/metrics_over_time_test_mixed.pkl",
+        "results/fb15k237-betae_10_0.0002_score_test_mixed_full_1757349830_k9k9hl3w/metrics_over_time_test_mixed.pkl"
+      ],
+      "outputs": [
+        "plots-rebuttal/fb15k237_full_comparison.pdf"
+      ]
+    },
+    "fb15k237_gnn_qe_full_comparison": {
+      "script": "analysis/plots.py",
+      "args": [
+        "--plots",
+        "fb15k237_gnn_qe_full_comparison",
+        "--output-dir",
+        "{output_dir}/plots-rebuttal"
+      ],
+      "inputs": [
+        "results/fb15k237-betae_gnnqe_default_test_mixed_full_1775400362/metrics_over_time_test_mixed.pkl",
+        "results/fb15k237-betae_gnnqe_score_1.0_0.5_complex_test_mixed_full_1775400213/metrics_over_time_test_mixed.pkl"
+      ],
+      "outputs": [
+        "plots-rebuttal/fb15k237_gnn_qe_full_comparison.pdf"
+      ]
+    },
+    "fb15k237_ultraquery_full_comparison": {
+      "script": "analysis/plots.py",
+      "args": [
+        "--plots",
+        "fb15k237_ultraquery_full_comparison",
+        "--output-dir",
+        "{output_dir}/plots-rebuttal"
+      ],
+      "inputs": [
+        "results/fb15k237-betae_ultraquery_default_test_mixed_full_1775503450/metrics_over_time_test_mixed.pkl",
+        "results/fb15k237-betae_ultraquery_score_1.0_0.5_complex_test_mixed_full_1775503442/metrics_over_time_test_mixed.pkl"
+      ],
+      "outputs": [
+        "plots-rebuttal/fb15k237_ultraquery_full_comparison.pdf"
+      ]
+    },
+    "hetionet_full_comparison": {
+      "script": "analysis/plots.py",
+      "args": [
+        "--plots",
+        "hetionet_full_comparison",
+        "--output-dir",
+        "{output_dir}/plots-rebuttal"
+      ],
+      "inputs": [
+        "results/hetionet_10_0.001_cosine_mean_test_mixed_full_1784977623_dnungge5/metrics_over_time_test_mixed.pkl",
+        "results/hetionet_10_0.001_default_test_mixed_full_1757178247_2vbjrw1k/metrics_over_time_test_mixed.pkl",
+        "results/hetionet_10_0.001_score_test_mixed_full_1757349853_s6l28qfp/metrics_over_time_test_mixed.pkl"
+      ],
+      "outputs": [
+        "plots-rebuttal/hetionet_full_comparison.pdf"
+      ]
+    },
+    "nell995_full_comparison": {
+      "script": "analysis/plots.py",
+      "args": [
+        "--plots",
+        "nell995_full_comparison",
+        "--output-dir",
+        "{output_dir}/plots-rebuttal"
+      ],
+      "inputs": [
+        "results/nell-betae_10_0.0002_cosine_mean_test_mixed_full_1784977711_bi0eed8g/metrics_over_time_test_mixed.pkl",
+        "results/nell-betae_10_0.0002_default_test_mixed_full_1757178218_9jqnj61o/metrics_over_time_test_mixed.pkl",
+        "results/nell-betae_10_0.0002_score_test_mixed_full_1757349943_q3v0uj0e/metrics_over_time_test_mixed.pkl"
+      ],
+      "outputs": [
+        "plots-rebuttal/nell995_full_comparison.pdf"
+      ]
+    },
+    "nell995_gnn_qe_full_comparison": {
+      "script": "analysis/plots.py",
+      "args": [
+        "--plots",
+        "nell995_gnn_qe_full_comparison",
+        "--output-dir",
+        "{output_dir}/plots-rebuttal"
+      ],
+      "inputs": [
+        "results/nell-betae_gnnqe_default_test_mixed_full_1775400662/metrics_over_time_test_mixed.pkl",
+        "results/nell-betae_gnnqe_score_1.0_0.25_complex_test_mixed_full_1775400819/metrics_over_time_test_mixed.pkl"
+      ],
+      "outputs": [
+        "plots-rebuttal/nell995_gnn_qe_full_comparison.pdf"
+      ]
+    },
+    "nell995_ultraquery_full_comparison": {
+      "script": "analysis/plots.py",
+      "args": [
+        "--plots",
+        "nell995_ultraquery_full_comparison",
+        "--output-dir",
+        "{output_dir}/plots-rebuttal"
+      ],
+      "inputs": [
+        "results/nell-betae_ultraquery_default_test_mixed_full_1775503441/metrics_over_time_test_mixed.pkl",
+        "results/nell-betae_ultraquery_score_1.0_0.25_complex_test_mixed_full_1775503452/metrics_over_time_test_mixed.pkl"
+      ],
+      "outputs": [
+        "plots-rebuttal/nell995_ultraquery_full_comparison.pdf"
+      ]
+    },
+    "fb15k237_noise_robustness": {
+      "script": "analysis/plots.py",
+      "args": [
+        "--plots",
+        "fb15k237_noise_robustness",
+        "--output-dir",
+        "{output_dir}/plots-rebuttal"
+      ],
+      "inputs": [
+        "results/fb15k237-betae_10_0.0002_default_test_mixed_full_1757178217_q1f9v156/metrics_over_time_test_mixed.pkl",
+        "results/fb15k237-betae_10_0.0002_score_test_mixed_full_1757349830_k9k9hl3w/metrics_over_time_test_mixed.pkl",
+        "results/robustness/fb15k237-betae_10_0.0002_score_noise0.1_test_mixed_full_1784983760_0busdx4m/metrics_over_time_test_mixed.pkl",
+        "results/robustness/fb15k237-betae_10_0.0002_score_noise0.2_test_mixed_full_1784983760_uezuylab/metrics_over_time_test_mixed.pkl",
+        "results/robustness/fb15k237-betae_10_0.0002_score_noise0.4_test_mixed_full_1784983760_scrtf729/metrics_over_time_test_mixed.pkl",
+        "results/robustness/fb15k237-betae_10_0.0002_score_noise0.6_test_mixed_full_1784983795_053be6j2/metrics_over_time_test_mixed.pkl",
+        "results/robustness/fb15k237-betae_10_0.0002_score_noise0.8_test_mixed_full_1784983788_qz4r902s/metrics_over_time_test_mixed.pkl"
+      ],
+      "outputs": [
+        "plots-rebuttal/fb15k237_noise_robustness.pdf"
+      ]
+    },
+    "tables": {
+      "script": "analysis/tables.py",
+      "args": [],
+      "inputs": [
+        "results/fb15k237-betae_10_0.0002_cosine_mean_test_mixed_full_1784977268_rscj5399/all_metrics_test_mixed.txt",
+        "results/fb15k237-betae_10_0.0002_cosine_mean_test_mixed_target_1757240412_4fkuo5mv/all_metrics_test_mixed.txt",
+        "results/fb15k237-betae_10_0.0002_default_test_mixed_full_1757178217_q1f9v156/all_metrics_test_mixed.txt",
+        "results/fb15k237-betae_10_0.0002_default_test_mixed_target_1757178216_rq8chcd6/all_metrics_test_mixed.txt",
+        "results/fb15k237-betae_10_0.0002_nqr_0.001_test_mixed_target_1757332560_2s3z0uom/all_metrics_test_mixed.txt",
+        "results/fb15k237-betae_10_0.0002_score_test_mixed_full_1757349830_k9k9hl3w/all_metrics_test_mixed.txt",
+        "results/fb15k237-betae_10_0.0002_score_test_mixed_target_1757349746_vcvn45r2/all_metrics_test_mixed.txt",
+        "results/hetionet_10_0.001_cosine_mean_test_mixed_full_1784977623_dnungge5/all_metrics_test_mixed.txt",
+        "results/hetionet_10_0.001_cosine_mean_test_mixed_target_1757240403_6n5n8deo/all_metrics_test_mixed.txt",
+        "results/hetionet_10_0.001_default_test_mixed_full_1757178247_2vbjrw1k/all_metrics_test_mixed.txt",
+        "results/hetionet_10_0.001_default_test_mixed_target_1757178246_dxkau1zu/all_metrics_test_mixed.txt",
+        "results/hetionet_10_0.001_nqr_0.001_test_mixed_target_1757350038_cd4q5jcy/all_metrics_test_mixed.txt",
+        "results/hetionet_10_0.001_score_test_mixed_full_1757349853_s6l28qfp/all_metrics_test_mixed.txt",
+        "results/hetionet_10_0.001_score_test_mixed_target_1757349853_6opdbv9s/all_metrics_test_mixed.txt",
+        "results/nell-betae_10_0.0002_cosine_mean_test_mixed_full_1784977711_bi0eed8g/all_metrics_test_mixed.txt",
+        "results/nell-betae_10_0.0002_cosine_mean_test_mixed_target_1757240402_p0iy5bvo/all_metrics_test_mixed.txt",
+        "results/nell-betae_10_0.0002_default_test_mixed_full_1757178218_9jqnj61o/all_metrics_test_mixed.txt",
+        "results/nell-betae_10_0.0002_default_test_mixed_target_1757178211_0pf4oo3l/all_metrics_test_mixed.txt",
+        "results/nell-betae_10_0.0002_nqr_0.001_test_mixed_target_1757350066_70pd7fnx/all_metrics_test_mixed.txt",
+        "results/nell-betae_10_0.0002_score_test_mixed_full_1757349943_q3v0uj0e/all_metrics_test_mixed.txt",
+        "results/nell-betae_10_0.0002_score_test_mixed_target_1757349914_mim7r1ox/all_metrics_test_mixed.txt"
+      ],
+      "stdout": "tables.txt",
+      "outputs": [
+        "tables.txt"
+      ]
+    },
+    "timing": {
+      "script": "analysis/generate_timing_table.py",
+      "args": [
+        "--output-file",
+        "{output_dir}/timing_comparison_table.tex"
+      ],
+      "inputs": [
+        "results/timings/fb15k237-betae_10_0.0002_default_test_mixed_target_1758717617_ny96wv5v/execution_times_test_mixed_default.txt",
+        "results/timings/fb15k237-betae_10_0.0002_score_test_mixed_target_1758717780_9mz2mm8t/execution_times_test_mixed_score.txt",
+        "results/timings/hetionet_10_0.0002_default_test_mixed_target_1758717974_hh6hp79t/execution_times_test_mixed_default.txt",
+        "results/timings/hetionet_10_0.0002_score_test_mixed_target_1758718361_mbxn6pg1/execution_times_test_mixed_score.txt",
+        "results/timings/nell-betae_10_0.0002_default_test_mixed_target_1758729698_9q8rd33g/execution_times_test_mixed_default.txt",
+        "results/timings/nell-betae_10_0.0002_score_test_mixed_target_1758730318_cwlj9j7s/execution_times_test_mixed_score.txt"
+      ],
+      "outputs": [
+        "timing_comparison_table.tex"
+      ]
+    },
+    "multi_variable": {
+      "script": "analysis/multi_variable_query_analysis.py",
+      "args": [
+        "--output-dir",
+        "{output_dir}/plots"
+      ],
+      "inputs": [
+        "results/fb15k237-betae_10_0.0002_score_test_mixed_full_1757349830_k9k9hl3w/all_metrics_test_mixed.txt",
+        "results/hetionet_10_0.001_score_test_mixed_full_1757349853_s6l28qfp/all_metrics_test_mixed.txt",
+        "results/nell-betae_10_0.0002_score_test_mixed_full_1757349943_q3v0uj0e/all_metrics_test_mixed.txt"
+      ],
+      "outputs": [
+        "plots/multi_variable_queries_full_mode_score.pdf"
+      ]
+    },
+    "fb15k237_target_base_model_delta": {
+      "script": "analysis/plots_base_model_study.py",
+      "args": [
+        "--dataset",
+        "FB15K-237",
+        "--mode",
+        "target",
+        "--output-dir",
+        "{output_dir}/plots-base-model-study"
+      ],
+      "inputs": [
+        "results/fb15k237-betae_10_0.0002_default_test_mixed_target_1757178216_rq8chcd6/metrics_over_time_test_mixed.pkl",
+        "results/fb15k237-betae_10_0.0002_score_test_mixed_target_1757349746_vcvn45r2/metrics_over_time_test_mixed.pkl",
+        "results/fb15k237-betae_gnnqe_default_test_mixed_target_1775320179/metrics_over_time_test_mixed.pkl",
+        "results/fb15k237-betae_gnnqe_score_1.0_0.5_complex_test_mixed_target_1775363573/metrics_over_time_test_mixed.pkl",
+        "results/fb15k237-betae_ultraquery_default_test_mixed_target_1775503434/metrics_over_time_test_mixed.pkl",
+        "results/fb15k237-betae_ultraquery_score_1.0_0.5_complex_test_mixed_target_1775503452/metrics_over_time_test_mixed.pkl"
+      ],
+      "outputs": [
+        "plots-base-model-study/fb15k237_target_base_model_delta.pdf"
+      ]
+    },
+    "fb15k237_full_base_model_delta": {
+      "script": "analysis/plots_base_model_study.py",
+      "args": [
+        "--dataset",
+        "FB15K-237",
+        "--mode",
+        "full",
+        "--output-dir",
+        "{output_dir}/plots-base-model-study"
+      ],
+      "inputs": [
+        "results/fb15k237-betae_10_0.0002_default_test_mixed_full_1757178217_q1f9v156/metrics_over_time_test_mixed.pkl",
+        "results/fb15k237-betae_10_0.0002_score_test_mixed_full_1757349830_k9k9hl3w/metrics_over_time_test_mixed.pkl",
+        "results/fb15k237-betae_gnnqe_default_test_mixed_full_1775400362/metrics_over_time_test_mixed.pkl",
+        "results/fb15k237-betae_gnnqe_score_1.0_0.5_complex_test_mixed_full_1775400213/metrics_over_time_test_mixed.pkl",
+        "results/fb15k237-betae_ultraquery_default_test_mixed_full_1775503450/metrics_over_time_test_mixed.pkl",
+        "results/fb15k237-betae_ultraquery_score_1.0_0.5_complex_test_mixed_full_1775503442/metrics_over_time_test_mixed.pkl"
+      ],
+      "outputs": [
+        "plots-base-model-study/fb15k237_full_base_model_delta.pdf"
+      ]
+    },
+    "nell995_target_base_model_delta": {
+      "script": "analysis/plots_base_model_study.py",
+      "args": [
+        "--dataset",
+        "NELL995",
+        "--mode",
+        "target",
+        "--output-dir",
+        "{output_dir}/plots-base-model-study"
+      ],
+      "inputs": [
+        "results/nell-betae_10_0.0002_default_test_mixed_target_1757178211_0pf4oo3l/metrics_over_time_test_mixed.pkl",
+        "results/nell-betae_10_0.0002_score_test_mixed_target_1757349914_mim7r1ox/metrics_over_time_test_mixed.pkl",
+        "results/nell-betae_gnnqe_default_test_mixed_target_1775400701/metrics_over_time_test_mixed.pkl",
+        "results/nell-betae_gnnqe_score_1.0_0.25_complex_test_mixed_target_1775400759/metrics_over_time_test_mixed.pkl",
+        "results/nell-betae_ultraquery_default_test_mixed_target_1775503445/metrics_over_time_test_mixed.pkl",
+        "results/nell-betae_ultraquery_score_1.0_0.25_complex_test_mixed_target_1775503440/metrics_over_time_test_mixed.pkl"
+      ],
+      "outputs": [
+        "plots-base-model-study/nell995_target_base_model_delta.pdf"
+      ]
+    },
+    "nell995_full_base_model_delta": {
+      "script": "analysis/plots_base_model_study.py",
+      "args": [
+        "--dataset",
+        "NELL995",
+        "--mode",
+        "full",
+        "--output-dir",
+        "{output_dir}/plots-base-model-study"
+      ],
+      "inputs": [
+        "results/nell-betae_10_0.0002_default_test_mixed_full_1757178218_9jqnj61o/metrics_over_time_test_mixed.pkl",
+        "results/nell-betae_10_0.0002_score_test_mixed_full_1757349943_q3v0uj0e/metrics_over_time_test_mixed.pkl",
+        "results/nell-betae_gnnqe_default_test_mixed_full_1775400662/metrics_over_time_test_mixed.pkl",
+        "results/nell-betae_gnnqe_score_1.0_0.25_complex_test_mixed_full_1775400819/metrics_over_time_test_mixed.pkl",
+        "results/nell-betae_ultraquery_default_test_mixed_full_1775503441/metrics_over_time_test_mixed.pkl",
+        "results/nell-betae_ultraquery_score_1.0_0.25_complex_test_mixed_full_1775503452/metrics_over_time_test_mixed.pkl"
+      ],
+      "outputs": [
+        "plots-base-model-study/nell995_full_base_model_delta.pdf"
+      ]
+    },
+    "embedding_2026-07-26_14-46-51": {
+      "script": "analysis/analyze_embedding_performance.py",
+      "args": [
+        "results/fb15k237-betae_10_0.0002_score_test_mixed_target_1785062843_ta8fndd2/embedding_analysis_test_mixed.csv",
+        "--output-dir",
+        "{output_dir}/embedding-performance/2026-07-26_14-46-51",
+        "--metrics",
+        "pairwise_accuracy",
+        "mrr_hard",
+        "hits@1_hard",
+        "hits@3_hard",
+        "hits@10_hard",
+        "mrr_easy",
+        "hits@1_easy",
+        "hits@3_easy",
+        "hits@10_easy",
+        "ndcg@10",
+        "ndcg@100",
+        "--correlations",
+        "spearman",
+        "pearson",
+        "--analysis-unit",
+        "session",
+        "--fdr-scope",
+        "per-source-method",
+        "--alpha",
+        "0.05",
+        "--min-samples",
+        "5"
+      ],
+      "inputs": [
+        "results/fb15k237-betae_10_0.0002_score_test_mixed_target_1785062843_ta8fndd2/embedding_analysis_test_mixed.csv"
+      ],
+      "outputs": [
+        "embedding-performance/2026-07-26_14-46-51/<timestamp>/"
+      ]
+    },
+    "embedding_2026-07-26_14-56-29": {
+      "script": "analysis/analyze_embedding_performance.py",
+      "args": [
+        "results/fb15k237-betae_10_0.0002_score_test_mixed_target_1785062843_ta8fndd2/embedding_analysis_test_mixed.csv",
+        "--output-dir",
+        "{output_dir}/embedding-performance/2026-07-26_14-56-29",
+        "--metrics",
+        "pairwise_accuracy",
+        "mrr_hard",
+        "hits@1_hard",
+        "hits@3_hard",
+        "hits@10_hard",
+        "mrr_easy",
+        "hits@1_easy",
+        "hits@3_easy",
+        "hits@10_easy",
+        "ndcg@10",
+        "ndcg@100",
+        "--correlations",
+        "spearman",
+        "pearson",
+        "--analysis-unit",
+        "query",
+        "--fdr-scope",
+        "per-source-method",
+        "--alpha",
+        "0.05",
+        "--min-samples",
+        "5"
+      ],
+      "inputs": [
+        "results/fb15k237-betae_10_0.0002_score_test_mixed_target_1785062843_ta8fndd2/embedding_analysis_test_mixed.csv"
+      ],
+      "outputs": [
+        "embedding-performance/2026-07-26_14-56-29/<timestamp>/"
+      ]
+    },
+    "embedding_2026-07-26_15-17-29": {
+      "script": "analysis/analyze_embedding_performance.py",
+      "args": [
+        "results/fb15k237-betae_10_0.0002_score_test_mixed_target_1785062843_ta8fndd2/embedding_analysis_test_mixed.csv",
+        "--output-dir",
+        "{output_dir}/embedding-performance/2026-07-26_15-17-29",
+        "--metrics",
+        "pairwise_accuracy",
+        "mrr_hard",
+        "hits@1_hard",
+        "hits@3_hard",
+        "hits@10_hard",
+        "mrr_easy",
+        "hits@1_easy",
+        "hits@3_easy",
+        "hits@10_easy",
+        "ndcg@10",
+        "ndcg@100",
+        "--correlations",
+        "spearman",
+        "pearson",
+        "--analysis-unit",
+        "query",
+        "--fdr-scope",
+        "per-source-method",
+        "--alpha",
+        "0.05",
+        "--min-samples",
+        "5"
+      ],
+      "inputs": [
+        "results/fb15k237-betae_10_0.0002_score_test_mixed_target_1785062843_ta8fndd2/embedding_analysis_test_mixed.csv"
+      ],
+      "outputs": [
+        "embedding-performance/2026-07-26_15-17-29/<timestamp>/"
+      ]
+    },
+    "embedding_2026-07-26_15-19-12": {
+      "script": "analysis/analyze_embedding_performance.py",
+      "args": [
+        "results/fb15k237-betae_10_0.0002_score_test_mixed_target_1785062843_ta8fndd2/embedding_analysis_test_mixed.csv",
+        "--output-dir",
+        "{output_dir}/embedding-performance/2026-07-26_15-19-12",
+        "--metrics",
+        "pairwise_accuracy",
+        "mrr_hard",
+        "--correlations",
+        "spearman",
+        "--analysis-unit",
+        "query",
+        "--fdr-scope",
+        "per-source-method",
+        "--alpha",
+        "0.05",
+        "--min-samples",
+        "5"
+      ],
+      "inputs": [
+        "results/fb15k237-betae_10_0.0002_score_test_mixed_target_1785062843_ta8fndd2/embedding_analysis_test_mixed.csv"
+      ],
+      "outputs": [
+        "embedding-performance/2026-07-26_15-19-12/<timestamp>/"
+      ]
+    },
+    "numeric_tables": {
+      "script": "analysis/plots.py",
+      "args": [
+        "--plots",
+        "fb15k237_target_comparison",
+        "hetionet_target_comparison",
+        "nell995_target_comparison",
+        "fb15k237_full_comparison",
+        "hetionet_full_comparison",
+        "nell995_full_comparison",
+        "--output-dir",
+        "{output_dir}/plots-numeric-tables",
+        "--latex-tables",
+        "{output_dir}/numeric_tables.tex"
+      ],
+      "inputs": [
+        "results/fb15k237-betae_10_0.0002_cosine_mean_test_mixed_full_1784977268_rscj5399/metrics_over_time_test_mixed.pkl",
+        "results/fb15k237-betae_10_0.0002_cosine_mean_test_mixed_target_1757240412_4fkuo5mv/metrics_over_time_test_mixed.pkl",
+        "results/fb15k237-betae_10_0.0002_default_test_mixed_full_1757178217_q1f9v156/metrics_over_time_test_mixed.pkl",
+        "results/fb15k237-betae_10_0.0002_default_test_mixed_target_1757178216_rq8chcd6/metrics_over_time_test_mixed.pkl",
+        "results/fb15k237-betae_10_0.0002_nqr_0.001_test_mixed_target_1757332560_2s3z0uom/metrics_over_time_test_mixed.pkl",
+        "results/fb15k237-betae_10_0.0002_score_test_mixed_full_1757349830_k9k9hl3w/metrics_over_time_test_mixed.pkl",
+        "results/fb15k237-betae_10_0.0002_score_test_mixed_target_1757349746_vcvn45r2/metrics_over_time_test_mixed.pkl",
+        "results/hetionet_10_0.001_cosine_mean_test_mixed_full_1784977623_dnungge5/metrics_over_time_test_mixed.pkl",
+        "results/hetionet_10_0.001_cosine_mean_test_mixed_target_1757240403_6n5n8deo/metrics_over_time_test_mixed.pkl",
+        "results/hetionet_10_0.001_default_test_mixed_full_1757178247_2vbjrw1k/metrics_over_time_test_mixed.pkl",
+        "results/hetionet_10_0.001_default_test_mixed_target_1757178246_dxkau1zu/metrics_over_time_test_mixed.pkl",
+        "results/hetionet_10_0.001_nqr_0.001_test_mixed_target_1757350038_cd4q5jcy/metrics_over_time_test_mixed.pkl",
+        "results/hetionet_10_0.001_score_test_mixed_full_1757349853_s6l28qfp/metrics_over_time_test_mixed.pkl",
+        "results/hetionet_10_0.001_score_test_mixed_target_1757349853_6opdbv9s/metrics_over_time_test_mixed.pkl",
+        "results/nell-betae_10_0.0002_cosine_mean_test_mixed_full_1784977711_bi0eed8g/metrics_over_time_test_mixed.pkl",
+        "results/nell-betae_10_0.0002_cosine_mean_test_mixed_target_1757240402_p0iy5bvo/metrics_over_time_test_mixed.pkl",
+        "results/nell-betae_10_0.0002_default_test_mixed_full_1757178218_9jqnj61o/metrics_over_time_test_mixed.pkl",
+        "results/nell-betae_10_0.0002_default_test_mixed_target_1757178211_0pf4oo3l/metrics_over_time_test_mixed.pkl",
+        "results/nell-betae_10_0.0002_nqr_0.001_test_mixed_target_1757350066_70pd7fnx/metrics_over_time_test_mixed.pkl",
+        "results/nell-betae_10_0.0002_score_test_mixed_full_1757349943_q3v0uj0e/metrics_over_time_test_mixed.pkl",
+        "results/nell-betae_10_0.0002_score_test_mixed_target_1757349914_mim7r1ox/metrics_over_time_test_mixed.pkl"
+      ],
+      "outputs": [
+        "numeric_tables.tex"
+      ]
+    }
+  },
+  "files": {
+    "checkpoints/fb15k237-betae/fb15k237-betae_ComplEx_Rank1000_RegN3_Lmbda0.05_W4.0/model.pt": {
+      "role": "checkpoint",
+      "bytes": 119833484,
+      "sha256": "cd858215229fd0b744d4475e2ba7996cbe82100b480ccb400f948e4a2cf96e23"
+    },
+    "checkpoints/hetionet/hetionet_ComplEx_Rank1000_RegN3_Lmbda0.05_W0.1/model.pt.tar.gz": {
+      "role": "checkpoint_archive",
+      "bytes": 339773819,
+      "sha256": "843c400919ae748d3bc663dbc079917ac2d79a79129d0124dbc46185311f7c21",
+      "extract_to": "checkpoints/hetionet/hetionet_ComplEx_Rank1000_RegN3_Lmbda0.05_W0.1/"
+    },
+    "checkpoints/nell-betae/nell-betae_ComplEx_Rank1000_RegN3_Lmbda0.05_W0.0/model.pt": {
+      "role": "checkpoint",
+      "bytes": 510089877,
+      "sha256": "cadf26f8d8961f9df6420511235e7d94223133c4b973162e9f4eb510926bcdbf"
+    },
+    "data/fb15k237.tar.zst": {
+      "role": "dataset_archive",
+      "bytes": 390357102,
+      "sha256": "a18bdc0c6e2ea2e2aaf62a0d1b491a54cef88a5e791980a51b7864d67061fad1",
+      "extract_to": "data/"
+    },
+    "data/hetionet.tar.zst": {
+      "role": "dataset_archive",
+      "bytes": 1454017428,
+      "sha256": "0d7af66b5bf006bc6c2310a90c0cccaddacc41b3c867205d18798038622f6391",
+      "extract_to": "data/"
+    },
+    "data/nell995.tar.zst": {
+      "role": "dataset_archive",
+      "bytes": 137559153,
+      "sha256": "c00e0a109d6ff4155fc2cec229a73b3174514895de6e54ae9b37fa151ec947e4",
+      "extract_to": "data/"
+    },
+    "results/fb15k237-betae_10_0.0002_cosine_mean_test_mixed_full_1784977268_rscj5399/metrics_over_time_test_mixed.pkl": {
+      "role": "analysis_input",
+      "bytes": 192548583,
+      "sha256": "758a998a7a841a63e14ec4e52064be9fef8f7599912a19c7ae88d90c49779298"
+    },
+    "results/fb15k237-betae_10_0.0002_cosine_mean_test_mixed_target_1757240412_4fkuo5mv/all_metrics_test_mixed.txt": {
+      "role": "analysis_input",
+      "bytes": 18547,
+      "sha256": "b9927c03ce941bb1dc2fd4cc05bb5931c51b895644dfd71d026f6b8d2af0f2ac"
+    },
+    "results/fb15k237-betae_10_0.0002_cosine_mean_test_mixed_target_1757240412_4fkuo5mv/metrics_over_time_test_mixed.pkl": {
+      "role": "analysis_input",
+      "bytes": 130987374,
+      "sha256": "27b3df83061e0ccbc83b2bfb5adec3f3422486d693f27b839d2ebae3d3f2f32b"
+    },
+    "results/fb15k237-betae_10_0.0002_default_test_mixed_full_1757178217_q1f9v156/all_metrics_test_mixed.txt": {
+      "role": "analysis_input",
+      "bytes": 29002,
+      "sha256": "3750c52f216c82e255731f15e11d4ab96e646521c9d3844b532a5c152beb0553"
+    },
+    "results/fb15k237-betae_10_0.0002_default_test_mixed_full_1757178217_q1f9v156/metrics_over_time_test_mixed.pkl": {
+      "role": "analysis_input",
+      "bytes": 31531359,
+      "sha256": "7d34a26dad54298a06f1234089f81e40581f1658697ce5a4f851bf31f4d1332e"
+    },
+    "results/fb15k237-betae_10_0.0002_default_test_mixed_target_1757178216_rq8chcd6/all_metrics_test_mixed.txt": {
+      "role": "analysis_input",
+      "bytes": 18486,
+      "sha256": "e5808627058cdf0ed683a30644bb4542ffa351210f12501d98dc722a97043eba"
+    },
+    "results/fb15k237-betae_10_0.0002_default_test_mixed_target_1757178216_rq8chcd6/metrics_over_time_test_mixed.pkl": {
+      "role": "analysis_input",
+      "bytes": 21450351,
+      "sha256": "e88cd81d1fcb8888575d966e38747fd41ee99a21addd08753816789e6ac44010"
+    },
+    "results/fb15k237-betae_10_0.0002_nqr_0.001_test_mixed_target_1757332560_2s3z0uom/all_metrics_test_mixed.txt": {
+      "role": "analysis_input",
+      "bytes": 18605,
+      "sha256": "15ae8eaa178a6a2ba93727d9fbe222d66c11435b74d93371df14c9918b705d68"
+    },
+    "results/fb15k237-betae_10_0.0002_nqr_0.001_test_mixed_target_1757332560_2s3z0uom/metrics_over_time_test_mixed.pkl": {
+      "role": "analysis_input",
+      "bytes": 130987374,
+      "sha256": "7a779f5557ffe1a9e0696ea7e6b6bafc809db7900ec98735938c1298d84ced72"
+    },
+    "results/fb15k237-betae_10_0.0002_score_test_mixed_full_1757349830_k9k9hl3w/all_metrics_test_mixed.txt": {
+      "role": "analysis_input",
+      "bytes": 29079,
+      "sha256": "f6e46d53c584ed8951d5acc3625156bd54989c0e80beba40120d0a6a0980ff37"
+    },
+    "results/fb15k237-betae_10_0.0002_score_test_mixed_full_1757349830_k9k9hl3w/metrics_over_time_test_mixed.pkl": {
+      "role": "analysis_input",
+      "bytes": 192548583,
+      "sha256": "fe524f5102854bd8fe371673919493d7f32e5c6a26f487b30e94f07662db033b"
+    },
+    "results/fb15k237-betae_10_0.0002_score_test_mixed_target_1757349746_vcvn45r2/all_metrics_test_mixed.txt": {
+      "role": "analysis_input",
+      "bytes": 18542,
+      "sha256": "1aa500a5ed033fc474ef1780eb98b20dc34affd6b1cfff151b555278f91d59d8"
+    },
+    "results/fb15k237-betae_10_0.0002_score_test_mixed_target_1757349746_vcvn45r2/metrics_over_time_test_mixed.pkl": {
+      "role": "analysis_input",
+      "bytes": 130987374,
+      "sha256": "c2112043d7745f5cfab676702f8f1054963c09d54f1320c527d79775ee9fc398"
+    },
+    "results/fb15k237-betae_10_0.0002_score_test_mixed_target_1785062843_ta8fndd2/embedding_analysis_test_mixed.csv": {
+      "role": "analysis_input",
+      "bytes": 11530562,
+      "sha256": "35cc0a87f62d1f4cb2c999b1c017846e35bf443a2ed08bad18935327b5405f6d"
+    },
+    "results/fb15k237-betae_gnnqe_cosine_0.75_0.5_complex_test_mixed_target_1775364114/metrics_over_time_test_mixed.pkl": {
+      "role": "analysis_input",
+      "bytes": 130987373,
+      "sha256": "8383cd0b36d9efe6da3890d2d6d6bb4b2c341218530b7ad11e33c0d3d5594e6d"
+    },
+    "results/fb15k237-betae_gnnqe_default_test_mixed_full_1775400362/metrics_over_time_test_mixed.pkl": {
+      "role": "analysis_input",
+      "bytes": 31531358,
+      "sha256": "b88724ac8dbbbfbc5f3d24249a1ab50649055c563e8b70e5f9b8594149f96c6a"
+    },
+    "results/fb15k237-betae_gnnqe_default_test_mixed_target_1775320179/metrics_over_time_test_mixed.pkl": {
+      "role": "analysis_input",
+      "bytes": 21450350,
+      "sha256": "b9758a5c10d915d09f0a479654833df8fdf710a5cd856940c5f4327ee826e7fb"
+    },
+    "results/fb15k237-betae_gnnqe_score_1.0_0.5_complex_test_mixed_full_1775400213/metrics_over_time_test_mixed.pkl": {
+      "role": "analysis_input",
+      "bytes": 192548582,
+      "sha256": "38ec98107445080dcaf195eb72054c1a4e97ebc2a45981631438e1e89d372b42"
+    },
+    "results/fb15k237-betae_gnnqe_score_1.0_0.5_complex_test_mixed_target_1775363573/metrics_over_time_test_mixed.pkl": {
+      "role": "analysis_input",
+      "bytes": 130987373,
+      "sha256": "c4a3bf22eda1b914cdb9f6c247c1e0df347aedd8940eb137335a44abeeddc825"
+    },
+    "results/fb15k237-betae_ultraquery_cosine_0.75_0.5_complex_test_mixed_target_1775503441/metrics_over_time_test_mixed.pkl": {
+      "role": "analysis_input",
+      "bytes": 130987373,
+      "sha256": "76dab53e473def2f2e5496167338c6ed3ce8e6d8cd2c228f23acb0a2b1d09191"
+    },
+    "results/fb15k237-betae_ultraquery_default_test_mixed_full_1775503450/metrics_over_time_test_mixed.pkl": {
+      "role": "analysis_input",
+      "bytes": 31531358,
+      "sha256": "4a30e03b19a162448330720f9bb8a42486fb9006e259fc2b15b158f83be4fde9"
+    },
+    "results/fb15k237-betae_ultraquery_default_test_mixed_target_1775503434/metrics_over_time_test_mixed.pkl": {
+      "role": "analysis_input",
+      "bytes": 21450350,
+      "sha256": "c745354ee7a3cc551e08a1e2080ef5457f758e16bba7359640ba2d2f61bbbce6"
+    },
+    "results/fb15k237-betae_ultraquery_score_1.0_0.5_complex_test_mixed_full_1775503442/metrics_over_time_test_mixed.pkl": {
+      "role": "analysis_input",
+      "bytes": 192548582,
+      "sha256": "f8b270515286f764b3c8b78d12e490e5ee6face290f12de81f4f32ba3335f731"
+    },
+    "results/fb15k237-betae_ultraquery_score_1.0_0.5_complex_test_mixed_target_1775503452/metrics_over_time_test_mixed.pkl": {
+      "role": "analysis_input",
+      "bytes": 130987373,
+      "sha256": "83fc4015d5e01e2e5d829d2b4cd619fb54aebe04a58c66728383edcad1675a4a"
+    },
+    "results/hetionet_10_0.001_cosine_mean_test_mixed_full_1784977623_dnungge5/metrics_over_time_test_mixed.pkl": {
+      "role": "analysis_input",
+      "bytes": 271683048,
+      "sha256": "2c9fb825422c9119e8043028489bb4460bff24df91a7858e84c154c7e12be91b"
+    },
+    "results/hetionet_10_0.001_cosine_mean_test_mixed_target_1757240403_6n5n8deo/all_metrics_test_mixed.txt": {
+      "role": "analysis_input",
+      "bytes": 18554,
+      "sha256": "de1680a8c078978b215786920a83e57709fb843540a62ce9d593027c88481ff1"
+    },
+    "results/hetionet_10_0.001_cosine_mean_test_mixed_target_1757240403_6n5n8deo/metrics_over_time_test_mixed.pkl": {
+      "role": "analysis_input",
+      "bytes": 204679104,
+      "sha256": "9754324d03d15165131c8581795f12dbdae80d552b2e506a7b643e7665fd095a"
+    },
+    "results/hetionet_10_0.001_default_test_mixed_full_1757178247_2vbjrw1k/all_metrics_test_mixed.txt": {
+      "role": "analysis_input",
+      "bytes": 29001,
+      "sha256": "cd4aef155003a130ddf417203bfd1b450971456c0f1b2faa3404e586c4e4ca95"
+    },
+    "results/hetionet_10_0.001_default_test_mixed_full_1757178247_2vbjrw1k/metrics_over_time_test_mixed.pkl": {
+      "role": "analysis_input",
+      "bytes": 44490062,
+      "sha256": "05c80e665f9f1e51f044be80abc7a83c0aeca0aa918ed95d7131e6bce398d472"
+    },
+    "results/hetionet_10_0.001_default_test_mixed_target_1757178246_dxkau1zu/all_metrics_test_mixed.txt": {
+      "role": "analysis_input",
+      "bytes": 18485,
+      "sha256": "67241c04152d29236facc786db83a621f7db2cc7c1ea1ce7f8e6ab51e098676c"
+    },
+    "results/hetionet_10_0.001_default_test_mixed_target_1757178246_dxkau1zu/metrics_over_time_test_mixed.pkl": {
+      "role": "analysis_input",
+      "bytes": 33517781,
+      "sha256": "d46398cfc7203f611d2b2fa51369b087db56195d85879b63945d2bb069b3be70"
+    },
+    "results/hetionet_10_0.001_nqr_0.001_test_mixed_target_1757350038_cd4q5jcy/all_metrics_test_mixed.txt": {
+      "role": "analysis_input",
+      "bytes": 18597,
+      "sha256": "8ee96fcf4d0954205f0e1003d53857423dd1901856af387605cb5229a6dd8a89"
+    },
+    "results/hetionet_10_0.001_nqr_0.001_test_mixed_target_1757350038_cd4q5jcy/metrics_over_time_test_mixed.pkl": {
+      "role": "analysis_input",
+      "bytes": 204679104,
+      "sha256": "fb46f33fb168854670a4408bc0f0251d37cae150cf6df1f64376300b1593b29b"
+    },
+    "results/hetionet_10_0.001_score_test_mixed_full_1757349853_s6l28qfp/all_metrics_test_mixed.txt": {
+      "role": "analysis_input",
+      "bytes": 29041,
+      "sha256": "2f9703658c250e871ec05e4a9ab9b54e8af712d97b0d5198f3b50a8ad440eeb8"
+    },
+    "results/hetionet_10_0.001_score_test_mixed_full_1757349853_s6l28qfp/metrics_over_time_test_mixed.pkl": {
+      "role": "analysis_input",
+      "bytes": 271683048,
+      "sha256": "603aeda68a9df32628708178ace887be6f40c62a501bb78c31fa858702607ae6"
+    },
+    "results/hetionet_10_0.001_score_test_mixed_target_1757349853_6opdbv9s/all_metrics_test_mixed.txt": {
+      "role": "analysis_input",
+      "bytes": 18519,
+      "sha256": "88bc50f4be23583f1402b1fa5b6bb7fa424b92afa1ab7bd6021c75d29e0b3d5b"
+    },
+    "results/hetionet_10_0.001_score_test_mixed_target_1757349853_6opdbv9s/metrics_over_time_test_mixed.pkl": {
+      "role": "analysis_input",
+      "bytes": 204679104,
+      "sha256": "6abad0abf3f745a8ac90bd5e0db2cdac6fd5c9518b21736c287221996c7dedfd"
+    },
+    "results/nell-betae_10_0.0002_cosine_mean_test_mixed_full_1784977711_bi0eed8g/metrics_over_time_test_mixed.pkl": {
+      "role": "analysis_input",
+      "bytes": 143906013,
+      "sha256": "ac25f824ed08bb9aed3e6ee6f237874470d0692fb655b962288f5e08e7cd46f8"
+    },
+    "results/nell-betae_10_0.0002_cosine_mean_test_mixed_target_1757240402_p0iy5bvo/all_metrics_test_mixed.txt": {
+      "role": "analysis_input",
+      "bytes": 18554,
+      "sha256": "4b8f6947b4bbe37aa9b70f4dbf9f8ba1a138c3c9899c86c98a3d75769582adbc"
+    },
+    "results/nell-betae_10_0.0002_cosine_mean_test_mixed_target_1757240402_p0iy5bvo/metrics_over_time_test_mixed.pkl": {
+      "role": "analysis_input",
+      "bytes": 112661610,
+      "sha256": "ead4d085b0d7697d5497fc1a49f8cd2f188a58509d9a21d4f480fa401c36ad4f"
+    },
+    "results/nell-betae_10_0.0002_default_test_mixed_full_1757178218_9jqnj61o/all_metrics_test_mixed.txt": {
+      "role": "analysis_input",
+      "bytes": 28994,
+      "sha256": "8c3fa8c50ed890c62826fe75c4d99691243645d1e495a21eb18956cd7a783ae9"
+    },
+    "results/nell-betae_10_0.0002_default_test_mixed_full_1757178218_9jqnj61o/metrics_over_time_test_mixed.pkl": {
+      "role": "analysis_input",
+      "bytes": 23565857,
+      "sha256": "7f1c36b1429d460b8978f6dc7f6e46bcb7578293ed2a5a19feb38e1a5b4871fc"
+    },
+    "results/nell-betae_10_0.0002_default_test_mixed_target_1757178211_0pf4oo3l/all_metrics_test_mixed.txt": {
+      "role": "analysis_input",
+      "bytes": 18482,
+      "sha256": "15462c9579459a7d8376bece16f5a540955bc364aeac41ccdfebd9e473e584fb"
+    },
+    "results/nell-betae_10_0.0002_default_test_mixed_target_1757178211_0pf4oo3l/metrics_over_time_test_mixed.pkl": {
+      "role": "analysis_input",
+      "bytes": 18449429,
+      "sha256": "232c3ae7feab8a4e0320f043dc8fb1ab8579c76ddff3eda4dac7a9aa632c214a"
+    },
+    "results/nell-betae_10_0.0002_nqr_0.001_test_mixed_target_1757350066_70pd7fnx/all_metrics_test_mixed.txt": {
+      "role": "analysis_input",
+      "bytes": 18603,
+      "sha256": "e9869c16f886b06d1fe9f55046a5f63f10fda070c2edc3f5128cfa6ef5ce8148"
+    },
+    "results/nell-betae_10_0.0002_nqr_0.001_test_mixed_target_1757350066_70pd7fnx/metrics_over_time_test_mixed.pkl": {
+      "role": "analysis_input",
+      "bytes": 112661610,
+      "sha256": "17d26a4d97c9ea0d7cf27523237e7ad9156c195c7f05a0a91a596dbbc26e0df8"
+    },
+    "results/nell-betae_10_0.0002_score_test_mixed_full_1757349943_q3v0uj0e/all_metrics_test_mixed.txt": {
+      "role": "analysis_input",
+      "bytes": 29044,
+      "sha256": "d0aa9521fbf2597f091419ef8cf3745f54f034b12355dc7a882d4a2f3f7fac7f"
+    },
+    "results/nell-betae_10_0.0002_score_test_mixed_full_1757349943_q3v0uj0e/metrics_over_time_test_mixed.pkl": {
+      "role": "analysis_input",
+      "bytes": 143906013,
+      "sha256": "dc94deaa5310748363d5a9bb490d2fa48b43daad4801961579514c9d51179c1a"
+    },
+    "results/nell-betae_10_0.0002_score_test_mixed_target_1757349914_mim7r1ox/all_metrics_test_mixed.txt": {
+      "role": "analysis_input",
+      "bytes": 18524,
+      "sha256": "b882aca43950051f44a69b805e163a8d6c16a07e8cd86505fd73e11f9b146cb0"
+    },
+    "results/nell-betae_10_0.0002_score_test_mixed_target_1757349914_mim7r1ox/metrics_over_time_test_mixed.pkl": {
+      "role": "analysis_input",
+      "bytes": 112661610,
+      "sha256": "06474804ea91d996ef20ba386e36ea25592c4a5cd9c6c9d06713fa6663851ff5"
+    },
+    "results/nell-betae_gnnqe_cosine_0.75_0.5_complex_test_mixed_target_1775400728/metrics_over_time_test_mixed.pkl": {
+      "role": "analysis_input",
+      "bytes": 112661609,
+      "sha256": "a919fc98ed19ef8628ca1cd57d2ea6daa633bbdecf5335f489c5c8c62a8a7b0e"
+    },
+    "results/nell-betae_gnnqe_default_test_mixed_full_1775400662/metrics_over_time_test_mixed.pkl": {
+      "role": "analysis_input",
+      "bytes": 23565856,
+      "sha256": "eff329be7e6110e15251ffd33d289c5d6bb9c9a568e2aa521db097962bf59a27"
+    },
+    "results/nell-betae_gnnqe_default_test_mixed_target_1775400701/metrics_over_time_test_mixed.pkl": {
+      "role": "analysis_input",
+      "bytes": 18449428,
+      "sha256": "d60150147a0d041ad1dc98631a4cd991dcb5d84f024d3d4f63126143b7cbfff0"
+    },
+    "results/nell-betae_gnnqe_score_1.0_0.25_complex_test_mixed_full_1775400819/metrics_over_time_test_mixed.pkl": {
+      "role": "analysis_input",
+      "bytes": 143906012,
+      "sha256": "4f0ab40a508ee4c771b1a41764e565b3b0be6158590c9460667cea028adbdc85"
+    },
+    "results/nell-betae_gnnqe_score_1.0_0.25_complex_test_mixed_target_1775400759/metrics_over_time_test_mixed.pkl": {
+      "role": "analysis_input",
+      "bytes": 112661609,
+      "sha256": "52acde3467107c1774c31b2bba94a9411ed14d3c1fa56aeb79b5ca5dda7243ec"
+    },
+    "results/nell-betae_ultraquery_cosine_0.75_0.5_complex_test_mixed_target_1775503445/metrics_over_time_test_mixed.pkl": {
+      "role": "analysis_input",
+      "bytes": 112661609,
+      "sha256": "4883b02e5b03a0e4933a443eb3cdf298dcb105a52890c7b78dbc0cb2fa673327"
+    },
+    "results/nell-betae_ultraquery_default_test_mixed_full_1775503441/metrics_over_time_test_mixed.pkl": {
+      "role": "analysis_input",
+      "bytes": 23565856,
+      "sha256": "fcfaf1bb4b3a1a2ab776a84c58d5a41a736955d1ae462dc77d473ce2f6154ee8"
+    },
+    "results/nell-betae_ultraquery_default_test_mixed_target_1775503445/metrics_over_time_test_mixed.pkl": {
+      "role": "analysis_input",
+      "bytes": 18449428,
+      "sha256": "1b1817a38dc7b189356512a64afdd12432ea0d62516bfd62299c40113c8c37e5"
+    },
+    "results/nell-betae_ultraquery_score_1.0_0.25_complex_test_mixed_full_1775503452/metrics_over_time_test_mixed.pkl": {
+      "role": "analysis_input",
+      "bytes": 143906012,
+      "sha256": "acc5f27903537c0892752faace1771cd69e4f9ef36023c8434f4ecd576292ccb"
+    },
+    "results/nell-betae_ultraquery_score_1.0_0.25_complex_test_mixed_target_1775503440/metrics_over_time_test_mixed.pkl": {
+      "role": "analysis_input",
+      "bytes": 112661609,
+      "sha256": "a340a47f639ee8bb638a792dc6b4279983218715ae48b18f3e43fe207bfd7ec7"
+    },
+    "results/nqr/fb15k237-betae_10_0.0002_nqr_0.0001_mixed_1746202310_501pfy42/501pfy42-model.pt.tar.gz": {
+      "role": "checkpoint_archive",
+      "bytes": 214427010,
+      "sha256": "46fcd44cc2ddd6e6b8283030e721f9a8d2ffc26ad3336129b2418e2c0e5cacd3",
+      "extract_to": "results/nqr/fb15k237-betae_10_0.0002_nqr_0.0001_mixed_1746202310_501pfy42/"
+    },
+    "results/nqr/hetionet_10_0.001_nqr_0.0001_mixed_1746901991_gq8ortzq/gq8ortzq-model.pt.tar.gz": {
+      "role": "checkpoint_archive",
+      "bytes": 443973257,
+      "sha256": "958f709c7eaa474e5d1ea76f4d7e52d509dab803ce1b8d94403c0103676dce64",
+      "extract_to": "results/nqr/hetionet_10_0.001_nqr_0.0001_mixed_1746901991_gq8ortzq/"
+    },
+    "results/nqr/nell-betae_10_0.0002_nqr_0.0001_mixed_target_1757335217_d8fwmwil/d8fwmwil-model.pt.tar.gz": {
+      "role": "checkpoint_archive",
+      "bytes": 574567038,
+      "sha256": "c3bcf944dafad98824c2ce0308ea391ae56d3127a6c5f3ea86d3df7d43d14d3e",
+      "extract_to": "results/nqr/nell-betae_10_0.0002_nqr_0.0001_mixed_target_1757335217_d8fwmwil/"
+    },
+    "results/robustness/fb15k237-betae_10_0.0002_score_noise0.1_test_mixed_full_1784983760_0busdx4m/metrics_over_time_test_mixed.pkl": {
+      "role": "analysis_input",
+      "bytes": 192548583,
+      "sha256": "545e35218e84f28a735311824ea9f48afd28910317c23642bcfd3fa1795a0282"
+    },
+    "results/robustness/fb15k237-betae_10_0.0002_score_noise0.2_test_mixed_full_1784983760_uezuylab/metrics_over_time_test_mixed.pkl": {
+      "role": "analysis_input",
+      "bytes": 192548583,
+      "sha256": "0cf75adf2ebfea0c671af03a853131e2577df6441c60ef23f2e467903bdd6652"
+    },
+    "results/robustness/fb15k237-betae_10_0.0002_score_noise0.4_test_mixed_full_1784983760_scrtf729/metrics_over_time_test_mixed.pkl": {
+      "role": "analysis_input",
+      "bytes": 192548583,
+      "sha256": "c54607dd73ce99b67e4ccf73ac6745f152ccfa8b6401b2b28f1a1632566ff194"
+    },
+    "results/robustness/fb15k237-betae_10_0.0002_score_noise0.6_test_mixed_full_1784983795_053be6j2/metrics_over_time_test_mixed.pkl": {
+      "role": "analysis_input",
+      "bytes": 192548583,
+      "sha256": "935cd720848a31e593960e11d3ac95bbfd47ba4570d4190fde739069dcffebed"
+    },
+    "results/robustness/fb15k237-betae_10_0.0002_score_noise0.8_test_mixed_full_1784983788_qz4r902s/metrics_over_time_test_mixed.pkl": {
+      "role": "analysis_input",
+      "bytes": 192548583,
+      "sha256": "8e6f5877ac6ce401ae4e47d5f96719060f010c861385902a3324ddcf55b70c69"
+    },
+    "results/timings/fb15k237-betae_10_0.0002_default_test_mixed_target_1758717617_ny96wv5v/execution_times_test_mixed_default.txt": {
+      "role": "analysis_input",
+      "bytes": 52167,
+      "sha256": "012bcceffe94755ffa47050a52461a18f4a5099ba77da108423efd6d68022aac"
+    },
+    "results/timings/fb15k237-betae_10_0.0002_score_test_mixed_target_1758717780_9mz2mm8t/execution_times_test_mixed_score.txt": {
+      "role": "analysis_input",
+      "bytes": 52165,
+      "sha256": "ee292ac223a0f500c7c8fa6a1dac71fcc2baf40d3b2b804f1d26cfaa84ac3b6f"
+    },
+    "results/timings/hetionet_10_0.0002_default_test_mixed_target_1758717974_hh6hp79t/execution_times_test_mixed_default.txt": {
+      "role": "analysis_input",
+      "bytes": 24807,
+      "sha256": "a4eb4b73e220c56c961154346021b5a1f5604d1cb4ea3726681240067c54a9ad"
+    },
+    "results/timings/hetionet_10_0.0002_score_test_mixed_target_1758718361_mbxn6pg1/execution_times_test_mixed_score.txt": {
+      "role": "analysis_input",
+      "bytes": 24805,
+      "sha256": "fc5f06389c2fbb43e098953ef9febfb627b4e6fd505206cd915a8157cda6edae"
+    },
+    "results/timings/nell-betae_10_0.0002_default_test_mixed_target_1758729698_9q8rd33g/execution_times_test_mixed_default.txt": {
+      "role": "analysis_input",
+      "bytes": 40287,
+      "sha256": "c54e551836c7302a28f21574114f2060e40c292f0ccb81d7ab7b349ebfb2c8e0"
+    },
+    "results/timings/nell-betae_10_0.0002_score_test_mixed_target_1758730318_cwlj9j7s/execution_times_test_mixed_score.txt": {
+      "role": "analysis_input",
+      "bytes": 40285,
+      "sha256": "b54a0bd51542593904a76c14cd963bf6dddee2abad7cc572ad9052b2c600af3d"
+    },
+    "score/gnnqe/checkpoints/model_FB15k237.pth": {
+      "role": "checkpoint",
+      "bytes": 57534764,
+      "sha256": "cb45202f9aa68da61a59b88721c76b5883274db309d4cf14037b8fc2c72a93b2"
+    },
+    "score/gnnqe/checkpoints/model_NELL995.pth": {
+      "role": "checkpoint",
+      "bytes": 35806658,
+      "sha256": "086619b977d7b45658c11b4804b6e0e1c92a356cd4f427b4bf5b8ea1ee7016b3"
+    },
+    "score/ultraquery/ckpts/ultra_3g.pth": {
+      "role": "checkpoint",
+      "bytes": 2127350,
+      "sha256": "fdedc01b0045fc089d2ad5da08569466b7b221691fe978a18e91082bbb133c18",
+      "distribution": "git"
+    },
+    "score/ultraquery/ckpts/ultra_4g.pth": {
+      "role": "checkpoint",
+      "bytes": 2127350,
+      "sha256": "48a046e708adf5632d87c30eacae01f5f51466b2301effdc2cb42358d22854e0",
+      "distribution": "git"
+    },
+    "score/ultraquery/ckpts/ultra_50g.pth": {
+      "role": "checkpoint",
+      "bytes": 2127350,
+      "sha256": "f1c5377b2cf547aaa67520ffb6fce27b75b6eb3417b86dc9cf9dba89964ed10f",
+      "distribution": "git"
+    },
+    "score/ultraquery/ckpts/ultraquery.pth": {
+      "role": "checkpoint",
+      "bytes": 2129462,
+      "sha256": "9b6dc20801c35e7c9ebe65764acb4ed9cb5bffc6b0a0a727bd48935589e9388d",
+      "distribution": "git"
+    },
+    "analysis/embedding-performance/2026-07-26_14-46-51/analysis_metadata.json": {
+      "role": "generated_output",
+      "bytes": 676,
+      "sha256": "b2ad32a31545189345172e7e2f8802e3b29d5cbf8c59943c5d4c8684f196c829"
+    },
+    "analysis/embedding-performance/2026-07-26_14-46-51/performance_by_precision.csv": {
+      "role": "generated_output",
+      "bytes": 8192096,
+      "sha256": "9a4977f7d476a226c54085a97aeb89a5286da618bba6336584358c28a0a76e08"
+    },
+    "analysis/embedding-performance/2026-07-26_14-46-51/precision_correlations.csv": {
+      "role": "generated_output",
+      "bytes": 38502,
+      "sha256": "1395a271680e4139d00425a4a3bc658362a77900befa1a86f0eaaff1f67312d0"
+    },
+    "analysis/embedding-performance/2026-07-26_14-56-29/analysis_metadata.json": {
+      "role": "generated_output",
+      "bytes": 674,
+      "sha256": "9e59c9ca4af5ead541ce1accb1a7ecad5e3ce9cfe713c989f39ecad67a552d2a"
+    },
+    "analysis/embedding-performance/2026-07-26_14-56-29/performance_by_precision.csv": {
+      "role": "generated_output",
+      "bytes": 8770192,
+      "sha256": "30fbcd103c97b9b0894c35c8b0c4b9b932ba4d8c89c6b28228d82a15a2622a2e"
+    },
+    "analysis/embedding-performance/2026-07-26_14-56-29/precision_correlations.csv": {
+      "role": "generated_output",
+      "bytes": 38026,
+      "sha256": "de5a3c17e457d01d63966522edaeffdce1e1585d4958b5332031862a04b6c35d"
+    },
+    "analysis/embedding-performance/2026-07-26_15-17-29/analysis_metadata.json": {
+      "role": "generated_output",
+      "bytes": 674,
+      "sha256": "9e59c9ca4af5ead541ce1accb1a7ecad5e3ce9cfe713c989f39ecad67a552d2a"
+    },
+    "analysis/embedding-performance/2026-07-26_15-17-29/performance_by_precision.csv": {
+      "role": "generated_output",
+      "bytes": 8770192,
+      "sha256": "30fbcd103c97b9b0894c35c8b0c4b9b932ba4d8c89c6b28228d82a15a2622a2e"
+    },
+    "analysis/embedding-performance/2026-07-26_15-17-29/precision_correlations.csv": {
+      "role": "generated_output",
+      "bytes": 38026,
+      "sha256": "de5a3c17e457d01d63966522edaeffdce1e1585d4958b5332031862a04b6c35d"
+    },
+    "analysis/embedding-performance/2026-07-26_15-19-12/analysis_metadata.json": {
+      "role": "generated_output",
+      "bytes": 641,
+      "sha256": "4e330f4932b129ecdaf2ba579926453ebf6f4c68c8ded95bb0cf2e6bd0cfdbdf"
+    },
+    "analysis/embedding-performance/2026-07-26_15-19-12/performance_by_precision.csv": {
+      "role": "generated_output",
+      "bytes": 2193411,
+      "sha256": "4fc6a58e75c720344fcb89d9836cb96b84446a3534283520bfded25963996dc0"
+    },
+    "analysis/embedding-performance/2026-07-26_15-19-12/precision_correlations.csv": {
+      "role": "generated_output",
+      "bytes": 3721,
+      "sha256": "b6c735d4a79eb384321cf17745dbc8da22243792bee982c038243968cdeb4d5e"
+    },
+    "analysis/embedding-performance/2026-07-26_15-19-12/precision_distribution.csv": {
+      "role": "generated_output",
+      "bytes": 3589,
+      "sha256": "a9014eba31645e52ba5258c4f3f1e24b23b3e480f089cc994f306b8767f8a467"
+    },
+    "plots/fb15k237_full_comparison.pdf": {
+      "role": "generated_output",
+      "bytes": 17661,
+      "sha256": "cfde898a342635c41ff725fafbed7a2fcbb0ee8a2afe5cdb19e9f6eca6a34b92"
+    },
+    "plots/fb15k237_target_comparison.pdf": {
+      "role": "generated_output",
+      "bytes": 22758,
+      "sha256": "28b21713f819a35068e20b201504c6e24d3662c31e61b6c5a047860cd6479dfb"
+    },
+    "plots/hetionet_full_comparison.pdf": {
+      "role": "generated_output",
+      "bytes": 17188,
+      "sha256": "687b34e83540bfbac668d0626f7b76d1a6b55f8658a9c91cbf407a22100fa1e0"
+    },
+    "plots/hetionet_target_comparison.pdf": {
+      "role": "generated_output",
+      "bytes": 22326,
+      "sha256": "b9667a234a24f5a0f091f719c234563a933e5be1453b58cac6e3c401bcd56cd3"
+    },
+    "plots/multi_variable_queries_full_mode_score.pdf": {
+      "role": "generated_output",
+      "bytes": 18377,
+      "sha256": "d455911bf64c23e873e3b7a02ea4ff348c9668776e60ccc6fbe3b54a5cd048f7"
+    },
+    "plots/nell995_full_comparison.pdf": {
+      "role": "generated_output",
+      "bytes": 19126,
+      "sha256": "87d51a37e170f5a86872f0d5e0b3f2171e66af145137a878f205aea45b2f6f6e"
+    },
+    "plots/nell995_target_comparison.pdf": {
+      "role": "generated_output",
+      "bytes": 24650,
+      "sha256": "566dba3787563e7c13e06b815e3e36ec2811b0fc9f93a724c0ff547a2d1fa732"
+    },
+    "plots-rebuttal/fb15k237_full_comparison.pdf": {
+      "role": "generated_output",
+      "bytes": 36165,
+      "sha256": "86b4ab828d3436622e6473e9c409f31dc148c30ae8876ca6600f24b2edd5cbe5",
+      "note": "Historical noise-robustness reference; regenerated by fb15k237_noise_robustness under a distinct filename."
+    },
+    "plots-rebuttal/fb15k237_target_comparison.pdf": {
+      "role": "generated_output",
+      "bytes": 25113,
+      "sha256": "d22e6c51c7a5c4ca553ed2c271f024ffb42269b67db3082ce2a7e4b1fb2c90fe"
+    },
+    "plots-rebuttal/hetionet_full_comparison.pdf": {
+      "role": "generated_output",
+      "bytes": 24001,
+      "sha256": "df7e8a60392d22b163df131cfa40cc937a99193b97c51acbb3f335e10679c06a"
+    },
+    "plots-rebuttal/hetionet_target_comparison.pdf": {
+      "role": "generated_output",
+      "bytes": 24679,
+      "sha256": "7ecd4dbfad0ccc5a38dc39063e782cea2d1ec4b4bb06096d253b9c8cbae112e9"
+    },
+    "plots-rebuttal/nell995_full_comparison.pdf": {
+      "role": "generated_output",
+      "bytes": 24334,
+      "sha256": "70e130731e8412110da7507dbc1be60108048fd9602747677a640bb15352f9a5"
+    },
+    "plots-rebuttal/nell995_target_comparison.pdf": {
+      "role": "generated_output",
+      "bytes": 27487,
+      "sha256": "dc46ee7bc96d1468c7ae92264564a4e9368bfd9d7b4ed32f2f720d55345f410c"
+    },
+    "plots-hits/fb15k237_full_comparison.pdf": {
+      "role": "generated_output",
+      "bytes": 13796,
+      "sha256": "fad923c4d2db9d6bcdb692edfccb9196030cd6696e8d46a9d352a0518f5fd02e"
+    },
+    "plots-hits/fb15k237_gnn_qe_full_comparison.pdf": {
+      "role": "generated_output",
+      "bytes": 21194,
+      "sha256": "13de5dab4901e3613c5ee710ca11c29a8119975f16a13d7c4c6916fc3e8db8c7"
+    },
+    "plots-hits/fb15k237_gnn_qe_target_comparison.pdf": {
+      "role": "generated_output",
+      "bytes": 24724,
+      "sha256": "c72423dfa08c746440f96b6ea0d1f42a5f4bdc2e225088ef949183a3c2b566cb"
+    },
+    "plots-hits/fb15k237_target_comparison.pdf": {
+      "role": "generated_output",
+      "bytes": 18925,
+      "sha256": "53dd9f67e58ab79af3d586148bfe5c449c2278772cf6969f274f34ac2cc6f787"
+    },
+    "plots-hits/fb15k237_ultraquery_full_comparison.pdf": {
+      "role": "generated_output",
+      "bytes": 21446,
+      "sha256": "c4502098ae5cc374fc57dcccc3d15c135a910497b489b34e35951c72649c0b5a"
+    },
+    "plots-hits/fb15k237_ultraquery_target_comparison.pdf": {
+      "role": "generated_output",
+      "bytes": 24938,
+      "sha256": "43ee7d34d2521216e858c6bc23b27db5112ca5c1aac60df0401540197efce00d"
+    },
+    "plots-hits/hetionet_full_comparison.pdf": {
+      "role": "generated_output",
+      "bytes": 13820,
+      "sha256": "3886ea844c2cf7c5306df4cec1673219a543570cd902d72a4a9cd6beeec26ba3"
+    },
+    "plots-hits/hetionet_target_comparison.pdf": {
+      "role": "generated_output",
+      "bytes": 18921,
+      "sha256": "8779979d65fd2adb554f07d959d8a61ee3b5cac084d38bf3549abfcb00c3a8bf"
+    },
+    "plots-hits/nell995_full_comparison.pdf": {
+      "role": "generated_output",
+      "bytes": 17423,
+      "sha256": "1d9ad375be20eafffbf8e9e31aeb484d60b6923e494d4858eb0de6c82edffa7c"
+    },
+    "plots-hits/nell995_gnn_qe_full_comparison.pdf": {
+      "role": "generated_output",
+      "bytes": 20924,
+      "sha256": "43b31d53a91b66304937f198d35d096cbd6a65125ac3230a50f74acaf3bfbc15"
+    },
+    "plots-hits/nell995_gnn_qe_target_comparison.pdf": {
+      "role": "generated_output",
+      "bytes": 24459,
+      "sha256": "40561bc8785b964a7b4c7e1dc389c4436da5469ed34613c357624d5f7f429168"
+    },
+    "plots-hits/nell995_target_comparison.pdf": {
+      "role": "generated_output",
+      "bytes": 23039,
+      "sha256": "f2c23c5a5602f2e014cefb6e5396d2da22890608e4aa9eb279869320e7031ff3"
+    },
+    "plots-hits/nell995_ultraquery_full_comparison.pdf": {
+      "role": "generated_output",
+      "bytes": 21179,
+      "sha256": "b262dbacc64524dd6b817a805596aa195e0b2608ada35dba355d93844803a47b"
+    },
+    "plots-hits/nell995_ultraquery_target_comparison.pdf": {
+      "role": "generated_output",
+      "bytes": 24675,
+      "sha256": "558b8637b23f5ab2b279d2c6f1547f5dab5f5fc3d3070484584e7481628d241a"
+    },
+    "plots-base-model-study/fb15k237_full_base_model_delta.pdf": {
+      "role": "generated_output",
+      "bytes": 28113,
+      "sha256": "3abc0e6ad3a0fce7375ad2f81e545ee114bb01fdb7bd8cf4f9de02ad81ca36ba"
+    },
+    "plots-base-model-study/fb15k237_target_base_model_delta.pdf": {
+      "role": "generated_output",
+      "bytes": 28423,
+      "sha256": "ef3715f506cad501120f53fdfe5c75ec8d1239b36c43d72576b792f938e544a1"
+    },
+    "plots-base-model-study/nell995_full_base_model_delta.pdf": {
+      "role": "generated_output",
+      "bytes": 28052,
+      "sha256": "316b249327a2b233b6c93416f73141f87566767ae3d16855e056c49d622f4f9b"
+    },
+    "plots-base-model-study/nell995_target_base_model_delta.pdf": {
+      "role": "generated_output",
+      "bytes": 28167,
+      "sha256": "01e7c7d6aa2f117b5a6362a59669304e71a09617cf1c6bc5bbc9f233bdf77284"
+    },
+    "results/v3/fb15k237-betae_10_0.0002_default_test_v3_mixed_full_1785750807_2l8r6dmc/all_metrics_test_mixed.txt": {
+      "role": "supplementary_results",
+      "bytes": 2708,
+      "sha256": "cd82557b21602c9a77f1ed181bc384257feaf747e9793bc1b4a5c91a75b632ca"
+    },
+    "results/v3/fb15k237-betae_10_0.0002_default_test_v3_mixed_full_1785750807_2l8r6dmc/average_metrics_test_mixed.txt": {
+      "role": "supplementary_results",
+      "bytes": 1349,
+      "sha256": "892ccc4e3453340c53a33c92601474b34bf2c99655f7cf1489852daa100ae72c"
+    },
+    "results/v3/fb15k237-betae_10_0.0002_default_test_v3_mixed_full_1785750807_2l8r6dmc/metrics_over_time_test_mixed.pkl": {
+      "role": "supplementary_results",
+      "bytes": 1473232,
+      "sha256": "1331b74b99a80751bd8594b524a0f0411b093cb280ec769312fe8856ac31adde"
+    },
+    "results/v3/fb15k237-betae_10_0.0002_default_test_v3_mixed_full_1785750807_2l8r6dmc/p_values_test_mixed.txt": {
+      "role": "supplementary_results",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "results/v3/fb15k237-betae_10_0.0002_score_test_v3_mixed_full_1785750447_kxd06505/all_metrics_test_mixed.txt": {
+      "role": "supplementary_results",
+      "bytes": 2716,
+      "sha256": "de6901c87bc275c91eda2022da4f1074007d26d3744b8e40dbfcadfa1e51aa3b"
+    },
+    "results/v3/fb15k237-betae_10_0.0002_score_test_v3_mixed_full_1785750447_kxd06505/average_metrics_test_mixed.txt": {
+      "role": "supplementary_results",
+      "bytes": 1353,
+      "sha256": "5ccfbbcbf5fbddf86f1f2fdc04cb741aa62df865099c7a44730e484468d83333"
+    },
+    "results/v3/fb15k237-betae_10_0.0002_score_test_v3_mixed_full_1785750447_kxd06505/metrics_over_time_test_mixed.pkl": {
+      "role": "supplementary_results",
+      "bytes": 12178783,
+      "sha256": "d5c58278335abef2807ccd2fffc8564fd29fc97f61e8d4f72012f84d50186bea"
+    },
+    "results/v3/fb15k237-betae_10_0.0002_score_test_v3_mixed_full_1785750447_kxd06505/p_values_test_mixed.txt": {
+      "role": "supplementary_results",
+      "bytes": 858,
+      "sha256": "45ccc2f0f1f4c21be0d23c6c5572977b88ac82fd75b59549154f8e9757ca5945"
+    },
+    "plots-hits/full_results_gnnqe_ultraquery.png.png": {
+      "role": "generated_output",
+      "bytes": 329865,
+      "sha256": "a9b5b59c2237f0530910191118e3b3a75eeba32f36968fe7746d265b1b566ea4"
+    },
+    "plots-hits/target-hits.png": {
+      "role": "generated_output",
+      "bytes": 259802,
+      "sha256": "34500f51026297b8451621ca9d202dbbb7d3c3a96599063a7b54debefd77b484"
+    },
+    "plots-hits/full-hits.png": {
+      "role": "generated_output",
+      "bytes": 203817,
+      "sha256": "826cb5ebb1beeeb4bac434903b745aa009450a248bb7836812f1f8595527debc"
+    },
+    "plots-hits/target_results_gnnqe_ultraquery.png": {
+      "role": "generated_output",
+      "bytes": 407945,
+      "sha256": "b17a89e66e3e57d7606328db0410adf2b47a47807009ec7e1c52385c98c57a14"
+    },
+    "results/fb15k237-betae_10_0.0002_cosine_mean_test_mixed_full_1784977268_rscj5399/all_metrics_test_mixed.txt": {
+      "role": "analysis_input",
+      "bytes": 29142,
+      "sha256": "904d6786aa0e1fb4574cffc7c38ac8140b5f709f4515437e546550ecbccbc42a"
+    },
+    "results/hetionet_10_0.001_cosine_mean_test_mixed_full_1784977623_dnungge5/all_metrics_test_mixed.txt": {
+      "role": "analysis_input",
+      "bytes": 29130,
+      "sha256": "94860225833313df3322c534635cfcd989999f840367a01c4076ad6e94bc01a8"
+    },
+    "results/nell-betae_10_0.0002_cosine_mean_test_mixed_full_1784977711_bi0eed8g/all_metrics_test_mixed.txt": {
+      "role": "analysis_input",
+      "bytes": 29130,
+      "sha256": "3e0b0c1b47c84da7b0500c697a1b8020d59abc2f38f0e724db5851bafdb191a2"
+    }
+  },
+  "excluded": {
+    "neural_adj/": "Rebuilt by QTO from the checkpoint and training graph.",
+    "checkpoints/fb15k-betae/": "Unused by the current experiment and analysis recipes.",
+    "wandb/": "Not required for analysis.",
+    "Snellius logs": "Not required for analysis."
+  }
+}

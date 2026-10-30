@@ -1,0 +1,24 @@
+# Hetionet MeanCosine Test Target Configuration
+
+# Data and model paths
+data_path: "data/hetionet"
+kbc_path: "checkpoints/hetionet/hetionet_ComplEx_Rank1000_RegN3_Lmbda0.05_W0.1/model.pt"
+
+# Model parameters
+fraction: 10
+thrshd: 0.001
+neg_scale: 6
+
+# MeanCosine reranker parameters
+alpha: 0.75  # Best hyperparameter from test scripts
+beta: 0.5
+
+# Evaluation settings
+do_test: true
+reranker: "cosine_mean"
+preference: "mixed"
+preference_mode: "target"  # MeanCosine only supports target mode
+
+# Logging
+wandb: true
+notes: "MeanCosine Hetionet target test a=0.75 b=0.5"

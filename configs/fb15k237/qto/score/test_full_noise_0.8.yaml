@@ -1,0 +1,20 @@
+# FB15k237 SCORE Full Preference-Noise Test Configuration
+
+data_path: "data/fb15k237-betae"
+kbc_path: "checkpoints/fb15k237-betae/fb15k237-betae_ComplEx_Rank1000_RegN3_Lmbda0.05_W4.0/model.pt"
+
+fraction: 10
+thrshd: 0.0002
+neg_scale: 3
+
+wp: 1.0
+wn: 0.5
+noise_fraction: 0.8
+
+do_test: true
+reranker: "score"
+preference: "mixed"
+preference_mode: "full"
+
+wandb: true
+notes: "SCORE FB15k237 full preference-noise test fraction=0.8"

@@ -1,0 +1,24 @@
+# NELL995 SCORE Test Target Configuration
+
+# Data and model paths
+data_path: "data/nell-betae"
+kbc_path: "checkpoints/nell-betae/nell-betae_ComplEx_Rank1000_RegN3_Lmbda0.05_W0.0/model.pt"
+
+# Model parameters
+fraction: 10
+thrshd: 0.0002
+neg_scale: 6
+
+# SCORE reranker parameters
+wp: 1.0
+wn: 0.25
+
+# Evaluation settings
+do_test: true
+reranker: "score"
+preference: "mixed"
+preference_mode: "target"
+
+# Logging
+wandb: true
+notes: "SCORE NELL995 target wp=1.0 wn=0.25"

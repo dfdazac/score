@@ -1,0 +1,25 @@
+# FB15k237 NQR Test Target Configuration
+
+# Data and model paths
+data_path: "data/fb15k237-betae"
+kbc_path: "checkpoints/fb15k237-betae/fb15k237-betae_ComplEx_Rank1000_RegN3_Lmbda0.05_W4.0/model.pt"
+
+# Model parameters
+fraction: 10
+thrshd: 0.0002
+neg_scale: 3
+
+# NQR specific parameters
+num_layers: 1
+preference_embedding: "selfattn"
+checkpoint: "results/nqr/fb15k237-betae_10_0.0002_nqr_0.0001_mixed_1746202310_501pfy42/501pfy42-model.pt"
+
+# Evaluation settings
+do_test: true
+reranker: "nqr"
+preference: "mixed"
+preference_mode: "target"  # NQR only supports target mode
+
+# Logging
+wandb: true
+notes: "Best NQR, FB15k237"

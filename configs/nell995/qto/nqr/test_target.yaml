@@ -1,0 +1,25 @@
+# NELL995 NQR Test Target Configuration
+
+# Data and model paths
+data_path: "data/nell-betae"
+kbc_path: "checkpoints/nell-betae/nell-betae_ComplEx_Rank1000_RegN3_Lmbda0.05_W0.0/model.pt"
+
+# Model parameters
+fraction: 10
+thrshd: 0.0002
+neg_scale: 6
+
+# NQR specific parameters
+num_layers: 1
+preference_embedding: "selfattn"
+checkpoint: "results/nqr/nell-betae_10_0.0002_nqr_0.0001_mixed_target_1757335217_d8fwmwil/d8fwmwil-model.pt"
+
+# Evaluation settings
+do_test: true
+reranker: "nqr"
+preference: "mixed"
+preference_mode: "target"  # NQR only supports target mode
+
+# Logging
+wandb: true
+notes: "NQR NELL995 target test"

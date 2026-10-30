@@ -1,0 +1,20 @@
+# FB15k237 QTO Test Target Configuration
+
+# Data and model paths
+data_path: "data/fb15k237-betae"
+kbc_path: "checkpoints/fb15k237-betae/fb15k237-betae_ComplEx_Rank1000_RegN3_Lmbda0.05_W4.0/model.pt"
+
+# Model parameters
+fraction: 10
+thrshd: 0.0002
+neg_scale: 3
+
+# Evaluation settings
+do_test: true
+reranker: "default"
+preference: "mixed"
+preference_mode: "target"
+
+# Logging
+wandb: true
+notes: "QTO FB15k237 target"

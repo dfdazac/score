@@ -1,0 +1,18 @@
+# FB15k237 QTO evaluation on joint x/y preference sessions
+
+data_path: "data/fb15k237-betae"
+kbc_path: "checkpoints/fb15k237-betae/fb15k237-betae_ComplEx_Rank1000_RegN3_Lmbda0.05_W4.0/model.pt"
+
+fraction: 10
+thrshd: 0.0002
+neg_scale: 3
+
+do_test: true
+tasks: "2p.3p"
+session_version: 3
+reranker: "default"
+preference: "mixed"
+preference_mode: "full"
+
+wandb: true
+notes: "QTO FB15k237 joint x/y test"

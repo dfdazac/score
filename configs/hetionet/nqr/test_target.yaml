@@ -1,0 +1,25 @@
+# Hetionet NQR Test Target Configuration
+
+# Data and model paths
+data_path: "data/hetionet"
+kbc_path: "checkpoints/hetionet/hetionet_ComplEx_Rank1000_RegN3_Lmbda0.05_W0.1/model.pt"
+
+# Model parameters
+fraction: 10
+thrshd: 0.001
+neg_scale: 6
+
+# NQR specific parameters
+num_layers: 1
+preference_embedding: "selfattn"
+checkpoint: "results/nqr/hetionet_10_0.001_nqr_0.0001_mixed_1746901991_gq8ortzq/gq8ortzq-model.pt"
+
+# Evaluation settings
+do_test: true
+reranker: "nqr"
+preference: "mixed"
+preference_mode: "target"  # NQR only supports target mode
+
+# Logging
+wandb: true
+notes: "NQR Hetionet target test"

@@ -1,0 +1,16 @@
+{% raw %}
+PREFIX ex: <http://example.org/>
+{% endraw %}
+
+{% set select_line = '(COUNT(*) AS ?n)' if count else '?x ?y' %}
+SELECT {{ select_line }}
+{% for split in splits %}
+FROM ex:{{ split }}
+{% endfor %}
+WHERE {
+    ex:Q{{ flat_ids[0] }} ex:P{{ flat_ids[1] }} ?x .
+    ex:Q{{ flat_ids[4] }} ex:P{{ flat_ids[5] }} ?y .
+    FILTER NOT EXISTS {
+        ?x ex:P{{ flat_ids[2] }} ?y .
+    }
+}

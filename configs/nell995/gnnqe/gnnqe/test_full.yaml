@@ -1,0 +1,53 @@
+output_dir: results
+
+dataset:
+  class: NELL995LogicalQuery
+  path: ~/score/data/nell-betae
+  load_sessions: yes
+
+task:
+  class: LogicalQuery
+  model:
+    class: GNN-QE
+    model:
+      class: NBFNet
+      input_dim: 32
+      hidden_dims: [32, 32, 32, 32]
+      message_func: distmult
+      aggregate_func: pna
+      short_cut: yes
+      layer_norm: yes
+      concat_hidden: yes
+      dependent: yes
+    logic: product
+    dropout_ratio: 0.25
+  criterion: bce
+  sample_weight: yes
+  adversarial_temperature: 0.2
+
+optimizer:
+  class: Adam
+  lr: 5.0e-3
+
+engine:
+  gpus: {{ gpus }}
+  batch_size: 8
+
+train:
+  num_epoch: 0
+
+checkpoint: {{ checkpoint }}
+
+metric: mrr
+
+do_test: true
+
+preference: mixed
+preference_mode: full
+reranker: default
+alpha: 0.5
+beta: 0.0
+wp: 1.0
+wn: 1.0
+save_scores: no
+test_run: no

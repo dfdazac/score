@@ -1,0 +1,24 @@
+# FB15k237 MeanCosine Test Full Configuration
+
+# Data and model paths
+data_path: "data/fb15k237-betae"
+kbc_path: "checkpoints/fb15k237-betae/fb15k237-betae_ComplEx_Rank1000_RegN3_Lmbda0.05_W4.0/model.pt"
+
+# Model parameters
+fraction: 10
+thrshd: 0.0002
+neg_scale: 3
+
+# MeanCosine reranker parameters
+alpha: 0.75
+beta: 0.5
+
+# Evaluation settings
+do_test: true
+reranker: "cosine_mean"
+preference: "mixed"
+preference_mode: "full"
+
+# Logging
+wandb: true
+notes: "MeanCosine FB15k237 full test a=0.75 b=0.5"

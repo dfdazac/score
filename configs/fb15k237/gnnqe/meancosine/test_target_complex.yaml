@@ -1,0 +1,56 @@
+output_dir: results
+
+dataset:
+  class: FB15k237LogicalQuery
+  path: ~/score/data/fb15k237-betae
+  load_sessions: yes
+
+task:
+  class: LogicalQuery
+  model:
+    class: GNN-QE
+    model:
+      class: NBFNet
+      input_dim: 32
+      hidden_dims: [32, 32, 32, 32]
+      message_func: distmult
+      aggregate_func: pna
+      short_cut: yes
+      layer_norm: yes
+      dependent: yes
+    logic: product
+    dropout_ratio: 0.25
+    entity_representation_source: complex
+    kbc_path: ~/score/checkpoints/fb15k237-betae/fb15k237-betae_ComplEx_Rank1000_RegN3_Lmbda0.05_W4.0/model.pt
+  criterion: bce
+  sample_weight: no
+  adversarial_temperature: 0.2
+
+optimizer:
+  class: Adam
+  lr: 5.0e-3
+
+engine:
+  gpus: {{ gpus }}
+  batch_size: 48
+
+train:
+  num_epoch: 0
+
+checkpoint: {{ checkpoint }}
+
+metric: mrr
+
+do_test: true
+
+preference: mixed
+preference_mode: target
+reranker: cosine
+alpha: 0.75
+beta: 0.5
+wp: 1.0
+wn: 1.0
+entity_representation_source: complex
+kbc_path: ~/score/checkpoints/fb15k237-betae/fb15k237-betae_ComplEx_Rank1000_RegN3_Lmbda0.05_W4.0/model.pt
+save_scores: no
+test_run: no

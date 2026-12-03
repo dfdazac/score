@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "zenodo_record": null,
+  "zenodo_record": "https://doi.org/10.5281/zenodo.17201409",
   "description": "Zenodo supplies datasets, checkpoints, analysis inputs, and generated outputs separately from Git. Paths are relative to the repository root.",
   "plots": [
     {

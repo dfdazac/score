@@ -2,18 +2,53 @@
 
 This repository implements **SCORE** (Similarity-Constrained Reweighting), a novel method for preference-aware complex query answering on knowledge graphs. SCORE leverages entity embeddings from knowledge graph completion models to rerank query results based on user preferences, using similarity-based evidence aggregation in the logit space.
 
+To cite our work, please use the following citation:
+
+```bibtex
+@inproceedings{daza2026similarityconstrained,
+  title     = {Similarity-Constrained Reweighting for Complex Query Answering on Knowledge Graphs},
+  author    = {Daniel Daza and Alberto Bernardi and Luca Costabello and Christophe Gueret and Michael Cochez and M.C. Schut},
+  booktitle = {The Fortieth Annual Conference on Neural Information Processing Systems},
+  year      = {2026},
+  url       = {https://openreview.net/forum?id=tl0ouNjqqZ}
+}
+```
+
 ## Overview
 
 SCORE addresses the problem of incorporating user preferences into complex query answering on knowledge graphs. Given a complex logical query and user feedback indicating preferred (positive) and non-preferred (negative) entities, SCORE reweights the initial query scores to better align with user preferences while preserving the overall ranking quality.
 
 ## Dataset Download
 
-Datasets, checkpoints, and saved analysis artifacts will be supplied separately
-through Zenodo (record URL/DOI: to verify).
+Datasets, checkpoints, and saved results are available on Zenodo:
+[10.5281/zenodo.17201409](https://doi.org/10.5281/zenodo.17201409).
 
 **Requirements**: Make sure you have `zstd` installed:
 - Ubuntu/Debian: `sudo apt install zstd`
 - macOS: `brew install zstd`
+
+Run the following from the repository root:
+
+```bash
+Z=https://zenodo.org/records/17201409/files
+
+# Datasets (extracted into data/)
+for d in fb15k237 nell995 hetionet; do
+  curl -L -o data/$d.tar.zst "$Z/$d.tar.zst?download=1"
+  tar --zstd -xf data/$d.tar.zst -C data
+done
+
+# Model checkpoints, needed to run experiments
+curl -L "$Z/checkpoints.tar?download=1" | tar -xf -
+tar -xzf checkpoints/hetionet/hetionet_ComplEx_Rank1000_RegN3_Lmbda0.05_W0.1/model.pt.tar.gz \
+  -C checkpoints/hetionet/hetionet_ComplEx_Rank1000_RegN3_Lmbda0.05_W0.1
+
+# Saved results, needed only to reproduce the tables and figures
+curl -L "$Z/results.tar.zst?download=1" | tar --zstd -xf -
+```
+
+The record also contains `reference-outputs.tar.zst` with our reference analysis
+outputs. See [ARTIFACTS.md](ARTIFACTS.md) for the full layout.
 
 ## Installation
 

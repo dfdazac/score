@@ -6,8 +6,9 @@ saved results, generated figures, and embedding summaries are supplied
 separately through Zenodo. The four original ULTRA/UltraQuery weights under
 `score/ultraquery/ckpts/` remain bundled in Git and do not need a separate
 download. Their manifest records use `distribution: git`; other files use
-Zenodo unless stated otherwise. The deposit URL/DOI is **to verify**; the manifest's
-`zenodo_record` is intentionally null until a record exists.
+Zenodo unless stated otherwise. The deposit is
+[10.5281/zenodo.17201409](https://doi.org/10.5281/zenodo.17201409), recorded as
+`zenodo_record` in the manifest.
 
 All manifest paths are relative to the repository root. Each `files` entry
 records a byte size, SHA-256, and role. Each `analyses` entry names the exact
@@ -21,10 +22,10 @@ preserve method labels, result paths, and rendering options.
 | `data/fb15k237.tar.zst` | Top-level `fb15k237-betae/`; extract into `data/`. Includes annotated and v3 test sessions. |
 | `data/hetionet.tar.zst` | Top-level `hetionet/`; extract into `data/`. |
 | `data/nell995.tar.zst` | Top-level `nell-betae/`; extract into `data/`. |
-| Checkpoint files | Place external weights at their exact manifest paths, including GNN-QE weights inside `score/`. The original ULTRA/UltraQuery weights are already tracked in Git. |
-| Checkpoint `.pt.tar.gz` archives | Each contains only its original weight basename. Extract into the archive's `extract_to` directory, alongside the archive. |
-| Analysis input files | Preserve the complete `results/<run>/...` paths listed under `analysis_input` in the manifest. If bundled, the bundle must contain paths starting with `results/` and be extracted into the repository root. No analysis-input bundle has been created by this change. |
-| Generated outputs | Preserve the paths of `generated_output` records for the reference figures and embedding summaries. These are optional when rerunning analyses from inputs. |
+| `checkpoints.tar` | All `checkpoint` and `checkpoint_archive` records at their manifest paths, including GNN-QE weights inside `score/`; extract into the repository root. The original ULTRA/UltraQuery weights are already tracked in Git. |
+| Checkpoint `.pt.tar.gz` archives | Inside `checkpoints.tar`. Each contains only its original weight basename. Extract into the archive's `extract_to` directory, alongside the archive. |
+| `results.tar.zst` | All `analysis_input` and `supplementary_results` records at their `results/...` paths; extract into the repository root. |
+| `reference-outputs.tar.zst` | The 13 `generated_output` records for reference figures and embedding summaries that were available locally when the deposit was made; extract into the repository root. These are optional when rerunning analyses from inputs. The other reference PDFs listed in the manifest are not deposited and can be regenerated. |
 
 For example, run from the repository root:
 
